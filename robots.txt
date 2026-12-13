@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rem-pushups.github.io/sitemap.xml

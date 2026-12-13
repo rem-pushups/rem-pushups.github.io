@@ -1,0 +1,17 @@
+{
+  "name": "REM \u2014 Push-Up Alarms & App Blocker",
+  "short_name": "REM",
+  "description": "A little movement. A better day.",
+  "lang": "en",
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#1649f5",
+  "background_color": "#fafcff",
+  "icons": [
+    {
+      "src": "/assets/rem-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}

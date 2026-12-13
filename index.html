@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REM — Push-Up Alarm Clock &amp; App Blocker for Android</title>
+  <meta name="description" content="Wake up with push-ups and earn your screen time. Set a push-up alarm, pause distracting apps and see your progress in REM for Android.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://rem-pushups.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="REM">
+  <meta property="og:title" content="REM — Push-Up Alarm Clock &amp; App Blocker for Android">
+  <meta property="og:description" content="Wake up with push-ups and earn your screen time. Set a push-up alarm, pause distracting apps and see your progress in REM for Android.">
+  <meta property="og:url" content="https://rem-pushups.github.io/">
+  <meta property="og:image" content="https://rem-pushups.github.io/assets/rem-logo.png">
+  <meta property="og:image:alt" content="Rem, the blue-and-white fox, watching the sunrise">
+  <link rel="icon" type="image/png" href="/assets/icon.png">
+  <link rel="apple-touch-icon" href="/assets/rem-logo.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/inter-latin.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/styles.5ace83fba582.css">
+  <script type="module" src="/app.f917b50b5236.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M2 6l4-4m12 0 4 4M7 19l-2 3m12-3 2 3"/></symbol>
+    <symbol id="done" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6-8.5M8 11l4 4L22 4"/></symbol>
+    <symbol id="weight" viewBox="0 0 24 24"><path d="M1 12h2m4 0h10m4 0h2M3 8v8M7 5v14M17 5v14M21 8v8" stroke-width="2.4"/></symbol>
+    <symbol id="flame" viewBox="0 0 24 24"><path d="M12 22C3 22 1 13 7 7c0 3 1 4 2 4 0-4 3-5 3-10 3 2 5 6 5 10 1 0 2-1 2-3 4 8 0 14-7 14Z"/></symbol>
+    <symbol id="apps" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="padlock" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/><rect x="4" y="10" width="16" height="12" rx="3"/></symbol>
+    <symbol id="rep" viewBox="-2 0 72 64">
+      <g stroke-width="4.5">
+        <path d="M6 41v5h3m37-1v1h5"/>
+        <g class="plank" fill="currentColor" stroke="none">
+          <path d="M5 39Q13 33 18 32L27 27Q31 25 35 24L43 19Q49 16 50 22Q50 26 44 28L31 32Q27 36 20 37L7 43Z"/>
+          <circle cx="57" cy="20" r="5.5"/>
+        </g>
+        <path class="arm" d="M46 23L44 34L46 45"/>
+      </g>
+      <path d="M3 52h57" stroke-width="2.5"/>
+    </symbol>
+  </svg>
+  <main id="main" tabindex="-1">
+    <section class="opening" aria-labelledby="hero-title">
+      <div class="stage">
+        <div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="pitch">
+          <h1 id="hero-title">Wake up. Push up.<br><span>Earn screen time.</span></h1>
+          <p>With REM, do push-ups to turn off your alarm or unlock the apps you choose.</p>
+          <div class="store">
+          <a class="play" href="/#how-it-works" data-download><svg viewBox="0 0 24 26" aria-hidden="true"><path fill="#42b5ff" d="M1 1Q0 1.6 0 3v20q0 1.3 1 2l12-12Z"/><path fill="#30d475" d="M1 1Q2.2 0 4 1l13 7.4-4.4 4.8Z"/><path fill="#ff424a" d="M1 25q1.2 1 3 0l13-7.4-4.4-4.8Z"/><path fill="#ffcf35" d="m12.6 13 4.4-4.6 5.2 3q2.1 1.6 0 3.2L17 17.6Z"/></svg><span class="store-label">Get on Google Play</span><span class="tour-label">See how it works</span></a>
+        </div>
+        </div>
+        <div class="product" role="img" aria-label="Example REM alarm for 7:00 AM every day with a 10 push-up goal, alongside your daily streak and push-up totals.">
+          <div class="burst" aria-hidden="true">
+            <i class="push-up"><svg aria-hidden="true"><use href="#rep"/></svg></i>
+            <i class="lock"><svg aria-hidden="true" viewBox="0 0 24 24">
+              <path class="shackle" d="M7 10V7a5 5 0 0 1 10 0v3"/>
+              <rect x="4" y="10" width="16" height="12" rx="3"/><path d="M12 15v2"/>
+            </svg></i>
+            <i class="fire"><svg aria-hidden="true"><use href="#flame"/></svg></i>
+            <i class="grid"><svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/>
+              <rect x="14" y="14" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/>
+            </svg></i>
+            <i class="lift"><svg aria-hidden="true"><use href="#weight"/></svg></i>
+            <i class="complete"><svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M21 12a9 9 0 1 1-6-8.5"/><path class="tick" pathLength="1" d="M8 11l4 4L22 4"/>
+            </svg></i>
+            <i class="ringing"><svg aria-hidden="true"><use href="#clock"/></svg></i>
+            <i class="credit"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m12 6 1.8 3.8 4.2.6-3 3 .7 4.2-3.7-2-3.7 2 .7-4.2-3-3 4.2-.6Z" fill="currentColor" stroke="none"/></svg></i>
+          </div>
+          <div class="phone" aria-hidden="true">
+            <div class="screen">
+              <div class="system">6:58 <svg viewBox="0 0 54 14"><path d="M0 4Q8-2 16 4l-8 10Zm18 9L31 1v12Z"/><rect x="35" y="2" width="17" height="10" rx="2" fill="none" stroke="currentColor"/><path d="M37 4h13v6H37Zm16 1h1v4h-1Z"/></svg></div>
+              <div class="numbers">
+                <div><svg aria-hidden="true"><use href="#done"/></svg><b>7</b>Alarms done</div>
+                <div><svg aria-hidden="true"><use href="#weight"/></svg><b>70</b>Push-ups</div>
+                <div><svg aria-hidden="true"><use href="#flame"/></svg><b>7</b>Day streak</div>
+              </div>
+              <div class="later"><svg aria-hidden="true"><use href="#clock"/></svg> 8:30 AM <small>5 push-ups</small><i class="switch"></i></div>
+              <div class="add">＋ Add alarm</div>
+              <div class="tabs"><div><svg aria-hidden="true"><use href="#clock"/></svg>Alarms</div><div><svg aria-hidden="true"><use href="#apps"/></svg>Apps</div></div>
+            </div>
+            <div class="alarm">
+              <div class="next"><svg aria-hidden="true"><use href="#clock"/></svg> Next alarm</div>
+              <strong>7:00 <small>AM</small></strong>
+              <div class="goal"><svg aria-hidden="true"><use href="#weight"/></svg> 10 push-ups <span>·</span> Every day</div>
+              <i class="switch"></i>
+              <img src="/assets/fox-a02.webp" width="640" height="640" alt="" fetchpriority="high">
+            </div>
+          </div>
+        </div>
+        <div class="cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>Scroll to explore</div>
+      </div>
+    </section>
+    <section class="wake" id="how-it-works" aria-labelledby="wake-title">
+      <div class="tour-stage">
+        <div class="tour-layout">
+          <h2 class="label" id="wake-title"><svg aria-hidden="true"><use href="#clock"/></svg> Push-up alarms</h2>
+          <ol class="tour-steps" role="list">
+            <li id="alarm-setup">
+              <h3>Set your <span>alarm.</span></h3>
+              <div class="tip">
+                <img src="/assets/tour/c01.webp" width="640" height="640" alt="" loading="lazy">
+                <p>Let’s set a 7:00 AM alarm with a goal of 10 push-ups.</p>
+              </div>
+              <img class="still" src="/assets/tour/setup.png" width="1048" height="2120" alt="Set alarm screen with the time, repeat schedule, push-ups, sound, vibration and REM voice." loading="lazy">
+            </li>
+            <li id="alarm-time">
+              <h3>Pick your <span>wake-up time.</span></h3>
+              <div class="tip">
+                <img src="/assets/tour/a03.webp" width="640" height="640" alt="" loading="lazy">
+                <p>Scroll the hour and minute wheels, then choose AM or PM.</p>
+              </div>
+            </li>
+            <li id="alarm-repeat">
+              <h3>Make it <span>repeat.</span></h3>
+              <div class="tip">
+                <img src="/assets/tour/a04.webp" width="640" height="640" alt="" loading="lazy">
+                <p>Choose once, every day, weekdays or your own mix of days.</p>
+              </div>
+              <img class="still" src="/assets/tour/repeat.png" width="1048" height="1090" alt="Repeat options with Every day selected." loading="lazy">
+            </li>
+            <li id="alarm-days">
+              <h3>Choose <span>custom days.</span></h3>
+              <div class="tip">
+                <img src="/assets/tour/a04.webp" width="640" height="640" alt="" loading="lazy">
+                <p>Tap the days you want. Here’s a Monday, Wednesday and Friday routine.</p>
+              </div>
+              <img class="still" src="/assets/tour/days.png" width="1048" height="912" alt="Monday, Wednesday and Friday selected." loading="lazy">
+            </li>
+            <li id="alarm-goal">
+              <h3>Set your <span>push-up goal.</span></h3>
+              <div class="tip">
+                <picture>
+                  <source media="(prefers-reduced-motion: no-preference)" srcset="/assets/tour/rem-pushup.webp">
+                  <img src="/assets/tour/a05.webp" width="640" height="640" alt="" loading="lazy">
+                </picture>
+                <p>Use the minus and plus buttons to set a goal from 1 to 30 push-ups.</p>
+              </div>
+            </li>
+            <li id="alarm-sound">
+              <h3>Pick your <span>alarm sound.</span></h3>
+              <div class="tip">
+                <img src="/assets/tour/a06.webp" width="640" height="640" alt="" loading="lazy">
+                <p>Tap a speaker to preview a tone. Pick one from your phone or add your own.</p>
+              </div>
+              <img class="still" src="/assets/tour/sound.png" width="1048" height="2000" alt="Android alarm tones with a preview button beside each sound." loading="lazy">
+            </li>
+            <li id="alarm-vibration">
+              <h3>Add <span>vibration.</span></h3>
+              <div class="tip">
+                <img src="/assets/tour/c03.webp" width="640" height="640" alt="" loading="lazy">
+                <p>Want a buzz with your alarm? Switch vibration on or off for this alarm.</p>
+              </div>
+            </li>
+            <li id="alarm-voice">
+              <h3>Hear <span>REM’s voice.</span></h3>
+              <div class="tip">
+                <img src="/assets/tour/c01.webp" width="640" height="640" alt="" loading="lazy">
+                <div class="voice-tip">
+                  <p>“First one down!” “Halfway there!” Preview my cheers in the app or turn them off.</p>
+                  <button class="listen" type="button" hidden>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h4l5-5v16l-5-5H5ZM17 9q3 3 0 6m3-9q5 6 0 12"/></svg>
+                    <span>Hear REM</span><span hidden>Stop preview</span>
+                  </button>
+                  <p class="audio-error" role="status" hidden>Audio unavailable. Try again.</p>
+                </div>
+              </div>
+            </li>
+            <li id="alarm-ringing">
+              <h3>Time to <span>wake up.</span></h3>
+              <div class="tip">
+                <img src="/assets/fox-a01.webp" width="640" height="640" alt="" loading="lazy">
+                <p>When it rings, tap Start push-ups. REM counts each rep with your front camera.</p>
+              </div>
+              <img class="still" src="/assets/tour/ringing-en.webp" width="1080" height="2120" alt="REM ringing at 7:00 AM with a Start push-ups button." loading="lazy">
+            </li>
+          </ol>
+          <div class="tour-controls" role="group" aria-label="Alarm walkthrough" hidden>
+            <button type="button" aria-label="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="tour-track"></div>
+            <button type="button" aria-label="Next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+          <div class="tour-art" aria-hidden="true" hidden>
+            <div class="dial"></div>
+            <div class="phone handset">
+              <div class="glass">
+                <div class="sheet"></div>
+              </div>
+              <div class="magnified">
+                <img src="/assets/tour/setup.png" width="1048" height="2120" alt="" loading="lazy">
+                <img src="/assets/tour/vibration.png" width="1048" height="164" alt="" loading="lazy" hidden>
+                <img src="/assets/tour/voice.png" width="1048" height="187" alt="" loading="lazy" hidden>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="focus" aria-labelledby="apps-title">
+      <div class="story">
+        <div class="copy">
+          <p class="label"><svg aria-hidden="true"><use href="#padlock"/></svg> App blocking</p>
+          <h2 id="apps-title">Move before<br>you scroll.</h2>
+          <p>Pick the apps you open out of habit. REM pauses them until you do a set of push-ups. Ten reps unlock 15 minutes. When time runs out, the pause returns.</p>
+        </div>
+        <figure class="unlock" aria-label="Example of a timed app unlock">
+          <img src="/assets/fox-p07.webp" width="640" height="640" alt="Rem holding up an unlocked phone" loading="lazy">
+          <div class="path">
+            <div class="lock"><svg aria-hidden="true" viewBox="0 0 24 24">
+              <path class="shackle" d="M7 10V7a5 5 0 0 1 10 0v3"/>
+              <rect x="4" y="10" width="16" height="12" rx="3"/><path d="M12 15v2"/>
+            </svg>Locked</div>
+            <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+            <div class="exercise"><svg aria-hidden="true"><use href="#rep"/></svg>10 push-ups</div>
+            <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+            <div><strong><span>15</span><svg aria-hidden="true" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" pathLength="15"/></svg></strong>min unlocked</div>
+          </div>
+          <figcaption>Example app unlock</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="routine" id="your-routine" aria-labelledby="routine-title">
+      <div class="routine-heading">
+        <p class="label">Your daily routine</p>
+        <h2 id="routine-title">A little effort.<br><span>Progress you can see.</span></h2>
+        <p>Wake up. Move. See your progress.</p>
+      </div>
+      <div class="routine-grid">
+        <article>
+          <img src="/assets/celebrate.webp" width="640" height="640" alt="" loading="lazy">
+          <h3>Celebrate your progress.</h3>
+          <p>See your push-ups and daily streak.</p>
+          <a href="/features/#progress">Explore your progress</a>
+        </article>
+        <article>
+          <picture>
+            <source media="(prefers-reduced-motion: no-preference)" srcset="/assets/tour/rem-pushup.webp">
+            <img src="/assets/tour/a05.webp" width="640" height="640" alt="" loading="lazy">
+          </picture>
+          <h3>Your credits.</h3>
+          <p>Do workouts to earn credits when available.</p>
+          <a href="/pricing/">Understand credits</a>
+        </article>
+        <article>
+          <img src="/assets/fox-p07.webp" width="640" height="640" alt="" loading="lazy">
+          <h3>Set your reminders.</h3>
+          <p>Get a reminder before your app time ends.</p>
+          <a href="/features/#control">Explore your options</a>
+        </article>
+      </div>
+    </section>
+    <section class="questions" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Common questions</h2>
+      <details>
+        <summary>How do push-up alarms work?</summary>
+        <p>Set your alarm and push-up goal. Saving requires camera permission and a confirmed credit balance that covers the goal. When it rings, complete your push-ups to stop it, or use the free offline stop.</p>
+      </details>
+      <details>
+        <summary>What if I can’t do push-ups?</summary>
+        <p>You can always stop the alarm for free, even offline. Stopping early doesn’t count toward your streak. You can also try knee-supported push-ups.</p>
+      </details>
+      <details>
+        <summary>Do you record me?</summary>
+        <p>No. Push-ups are counted on your phone. Camera footage isn’t saved or uploaded. Your rep totals can sync to your account.</p>
+      </details>
+      <details>
+        <summary>Why do you need Accessibility access?</summary>
+        <p>To detect and block selected apps. REM doesn’t read your screen or perform gestures. You can disable blocking anytime. Alarms don’t need this permission.</p>
+      </details>
+      <details id="credits">
+        <summary>How do credits and app unlocks work?</summary>
+        <p>Do push-ups to unlock apps directly. Dedicated credit workouts earn credits when available; alarm and direct-unlock reps don’t. When spending is enabled, credits can contribute to app access or an alarm challenge. Check the in-app availability and confirmation before spending.</p>
+      </details>
+      <details>
+        <summary>How do I delete my account?</summary>
+        <p>Go to account settings and select Delete account. Your cloud data is deleted, while local data stays on your phone. See <a href="/privacy/#control">account and device data</a> for details.</p>
+      </details>
+      <div class="faq-more" id="faq-more" aria-hidden="true" inert>
+        <div class="faq-more-inner">
+          <details>
+            <summary>Is REM free?</summary>
+            <p>Yes. REM is 100% free, with no ads. Built to help you improve your health, not sell you something.</p>
+          </details>
+          <details>
+            <summary>What's our mission?</summary>
+            <p>Less screen time. More time for your health. We want to help you build better habits, one push-up at a time.</p>
+          </details>
+          <details>
+            <summary>How do I build a daily streak?</summary>
+            <p>Complete an alarm challenge on consecutive days to build your daily streak. Credit-funded completion can contribute a day on that device when spending is enabled, but never adds physical push-ups. Creating an alarm has its own separate streak.</p>
+          </details>
+          <details>
+            <summary>Which apps should I block?</summary>
+            <p>We recommend starting with apps you spend a lot of time on, such as Instagram, TikTok, Snapchat, Pinterest, and Duolingo. The choice is always yours.</p>
+          </details>
+          <details>
+            <summary>Which languages can I use?</summary>
+            <p>REM supports English, Hebrew and Arabic, including right-to-left layouts. You can also switch this website between all three languages.</p>
+          </details>
+          <details>
+            <summary>What if I'm tired or can't do regular push-ups?</summary>
+            <p>We built REM with you in mind. Both regular and knee-supported push-ups are supported. Our goal is to help you get back into exercising at your own pace.</p>
+          </details>
+        </div>
+      </div>
+      <button class="faq-toggle" type="button" aria-expanded="false" aria-controls="faq-more">
+        <span class="faq-show-more">Show more</span><span class="faq-show-less">Show less</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+    </section>
+    <section class="close" id="download" aria-labelledby="close-title">
+      <img src="/assets/fox-a01.webp" loading="lazy" width="640" height="640" alt="Rem stretching beside an alarm clock">
+      <div>
+        <h2 id="close-title">Wake up with REM.</h2>
+        <div class="store">
+          <a class="play" href="/#how-it-works" data-download><svg viewBox="0 0 24 26" aria-hidden="true"><path fill="#42b5ff" d="M1 1Q0 1.6 0 3v20q0 1.3 1 2l12-12Z"/><path fill="#30d475" d="M1 1Q2.2 0 4 1l13 7.4-4.4 4.8Z"/><path fill="#ff424a" d="M1 25q1.2 1 3 0l13-7.4-4.4-4.8Z"/><path fill="#ffcf35" d="m12.6 13 4.4-4.6 5.2 3q2.1 1.6 0 3.2L17 17.6Z"/></svg><span class="store-label">Get on Google Play</span><span class="tour-label">See how it works</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Help and policies">
+      <a href="/#faq">Common questions</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/privacy/#control">Delete account</a>
+    </nav>
+    <span>© 2026 REM</span>
+  </footer>
+</body>
+</html>
