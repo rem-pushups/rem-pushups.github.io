@@ -1,5 +1,4 @@
-import { PLAY_STORE_URL } from "./config.2abc74eeb1cc.js";
-import { setupLanguage } from "./language.125c04c7ae0b.js";
+import { setupLanguage } from "./language.29236d6c374e.js";
 import { setupAlarmTour } from "./alarm-tour.70aa29428000.js";
 
 setupLanguage();
@@ -7,7 +6,11 @@ setupLanguage();
 const faqToggle = document.querySelector(".faq-toggle");
 if (faqToggle) {
   const more = document.querySelector("#faq-more");
+  faqToggle.hidden = false;
+  more.setAttribute("aria-hidden", "true");
+  more.inert = true;
   faqToggle.addEventListener("click", () => {
+    more.classList.add("user-toggled");
     const expanded = faqToggle.getAttribute("aria-expanded") !== "true";
     faqToggle.setAttribute("aria-expanded", String(expanded));
     more.setAttribute("aria-hidden", String(!expanded));
@@ -16,8 +19,19 @@ if (faqToggle) {
   });
 }
 
-if (PLAY_STORE_URL) {
-  for (const action of document.querySelectorAll("[data-download]")) action.href = PLAY_STORE_URL;
+const repetitions = document.querySelector("#rep-count");
+if (repetitions) {
+  const result = document.querySelector("output[for=rep-count]");
+  repetitions.parentElement.hidden = false;
+  const calculate = () => {
+    const n = repetitions.valueAsNumber;
+    result.value = repetitions.validity.valid && Number.isInteger(n)
+      ? Math.floor(n * 1.5) + " " + result.dataset.min + (n % 2 ? " 30 " + result.dataset.sec : "")
+      : "—";
+  };
+  repetitions.addEventListener("input", calculate);
+  window.addEventListener("pageshow", calculate);
+  calculate();
 }
 
 const opening = document.querySelector(".opening");
@@ -25,42 +39,6 @@ if (opening) setupReveal(opening);
 
 const tour = document.querySelector(".wake");
 if (tour) setupAlarmTour(tour);
-
-const unlock = document.querySelector(".unlock .path");
-if (unlock) setupUnlock(unlock);
-
-function setupUnlock(path) {
-  const counter = path.querySelector("strong");
-  // Keep the final value in the accessibility tree throughout the roll.
-  for (let value = 0; value <= 15; value++) {
-    const digit = document.createElement("span");
-    digit.setAttribute("aria-hidden", "true");
-    digit.textContent = value;
-    digit.style.animationDelay = `${value * 200}ms`;
-    counter.append(digit);
-  }
-
-  const motion = matchMedia("(prefers-reduced-motion: no-preference)");
-  const steps = path.children;
-  const durations = [1500, 550, 2400, 550, 4500];
-  let visible = false;
-  let timer;
-  function play(index) {
-    for (const step of steps) step.classList.toggle("active", step === steps[index]);
-    timer = setTimeout(() => play((index + 1) % steps.length), durations[index]);
-  }
-  function restart() {
-    clearTimeout(timer);
-    for (const step of steps) step.classList.remove("active");
-    if (visible && motion.matches && !document.hidden) play(0);
-  }
-  new IntersectionObserver(([entry]) => {
-    visible = entry.intersectionRatio >= .5;
-    restart();
-  }, {threshold: .5}).observe(path);
-  motion.addEventListener("change", restart);
-  document.addEventListener("visibilitychange", restart);
-}
 
 function setupReveal(scene) {
   const stage = scene.querySelector(".stage");
