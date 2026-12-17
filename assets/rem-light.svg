@@ -26,4 +26,16 @@
                            0 0 0 0 .957
                            0 0 0 1 0"/>
   </filter>
+  <filter id="mist" color-interpolation-filters="sRGB">
+    <feColorMatrix values="0 0 0 0 .953
+                           0 0 0 0 .973
+                           0 0 0 0 1
+                           0 0 0 1 0"/>
+  </filter>
+  <filter id="sun" color-interpolation-filters="sRGB">
+    <feColorMatrix values="0 0 0 0 1
+                           0 0 0 0 .984
+                           0 0 0 0 .856
+                           0 0 0 1 0"/>
+  </filter>
 </svg>
