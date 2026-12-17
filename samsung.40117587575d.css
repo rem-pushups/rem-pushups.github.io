@@ -1,0 +1,86 @@
+/* Loaded only for Samsung's forced page repaint. Keep photographs out of
+   text filters and leave fixed and sticky positioning on their own layers. */
+:root {
+  --paper:url(/assets/rem-light.svg#paper);
+  --sky:url(/assets/rem-light.svg#sky);
+  --ink:url(/assets/rem-light.svg#copy);
+  --accent:url(/assets/rem-light.svg#blue);
+  --photo:brightness(var(--image-gain));
+}
+html,body {background:transparent}
+body::before {
+  content:""; position:fixed; inset:0; background:white; filter:var(--sky);
+  z-index:-2; pointer-events:none;
+}
+img,canvas {filter:var(--photo)}
+.orbit-face img {filter:var(--photo) drop-shadow(0 1.3em .9em #144d982b)}
+.sky,.studio .sky,.close {
+  background:none; isolation:isolate;
+}
+.close {position:relative}
+.sky::before,.sky::after,.close::before,.close::after,.orbit-face::before,
+:is(.choose-pane,.save-pane,.access-pane,.access-preview,.editor,.sound-pane,#coming)::before {
+  content:""; position:absolute; inset:0; z-index:-1; border-radius:inherit; pointer-events:none;
+}
+.sky::before,.close::before {
+  background:url(/assets/morning.webp) center/100% 100% no-repeat;
+  filter:brightness(calc(1.35 * var(--image-gain))) saturate(1.12);
+}
+.sky::after,.close::after {
+  background:radial-gradient(ellipse 75% 80% at 22% 35%,white,#f5fbffed 46%,transparent),
+             linear-gradient(#e1f3ffad,#ffffff2b 83%);
+  filter:var(--sky);
+}
+.studio .orbit-face {background:none;isolation:isolate;box-shadow:none}
+.orbit-face::before {
+  background:radial-gradient(circle at 62% 11%,#fff,#e2f2ff 45%,#a3d2ff 92%);
+  box-shadow:0 0 0 1.36vw #ffffffa3,0 0 0 3.86vw #ffffff70;
+  filter:var(--sky);
+}
+.orbit-face svg,.orbit-ticks,.hero-free,.free-message,.label,.faq-toggle,.see-all,
+.routine-grid a,.credit-link,.support-art span,.inline-story,.demo a {filter:var(--accent)}
+h1,h2,h3,.time-chip,.see,.tip>div,summary,footer,.try-goal,.credit-reset,
+.workout-heading strong,.lake-view>strong,.credit-sum {filter:var(--paper)}
+p:not(.label,.notice):not(:has(img,a)),.byline,figcaption {filter:var(--ink)}
+.walk .tip>div p {filter:none}
+/* Small filled shapes can be exempt from Samsung's background repaint. */
+.walk .tip>div::before,.studio .app-prompt::after {display:none}
+.edit-count i {background:transparent}
+.tour-track button[aria-current=step]::after {filter:var(--accent)}
+.auto-scroll,.play,.workout-choices button,.credit-continue,.tour-controls>button,
+.lake-balance,body>.language a {filter:var(--photo)}
+.studio .walk .tour-stage {background:transparent}
+.walk .dial,.lake-stage::before,.lake-sun,.lake-chapter::before {filter:var(--sky)}
+.tour-controls>button:first-child,.tour-controls>button[aria-disabled=true],
+.workout-choices button:disabled:not(.selected) {filter:var(--paper)}
+
+/* Separate the pale device surfaces from the art and the night scenes. */
+.studio :is(.hero-block,.walk) :is(.choose-pane,.access-preview,.editor,.sound-pane,.save-pane,.access-pane),
+#coming {background:transparent;isolation:isolate}
+:is(.choose-pane,.save-pane,.access-pane,.access-preview,.editor,.sound-pane,#coming)::before {
+  background:white;filter:var(--sky);
+}
+.app-prompt,.app-tabs,.game-row :is(span,b,bdi),.access-preview :is(strong,span),
+.access-pane :is(strong bdi,small,b,span),.save-pane :is(b,strong,span):not(.device-button),
+.wake-footer>strong,.block-pane>b,.device-title,.edit-row,.numeric-time,.repeat-pane,.sound-pane {filter:var(--paper)}
+.device-button,.editor-actions,.access-preview svg,.camp::before {filter:var(--photo)}
+.numeric-time .device-button,.repeat-pane .device-button,.sound-pane::before {filter:none}
+
+.journal-nav :is(.journal-sections,.language,.journal-brand span),.crumbs,.skip-link,
+.document :is(ul,ol,dl,.notice,.scene-rail>a),.document>a:not(.support-art),
+.reading :is(ul,ol,table,.controls),p:has(a),.scene-rail :is(strong,small) {filter:var(--paper)}
+.scene-rail button[aria-pressed=true] small {filter:var(--photo)}
+.demo,.earn,.camera-setup {background:transparent}
+#coming button,#coming a {filter:var(--paper)}
+@media(min-width:761px) {
+  .auto-scroll {filter:var(--paper)}
+}
+@media(max-width:760px) {
+  .rem-site .language {filter:var(--paper)}
+  .rem-site .language a {filter:none}
+  .sky::before,.close::before {background:url(/assets/morning-small.webp) center bottom/100% 59% no-repeat}
+  .sky::after,.close::after {
+    background:radial-gradient(ellipse 110% 74% at 42% 27%,white,#f3faffcb 50%,transparent),
+               linear-gradient(#e3f3ff 41%,transparent 68%);
+  }
+}
