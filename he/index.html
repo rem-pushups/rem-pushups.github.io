@@ -15,8 +15,8 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/inter-latin.woff" as="font" type="font/woff" crossorigin="">
   <link rel="stylesheet" href="/styles.ebdc105b3241.css">
-  <link rel="stylesheet" href="/scroll.99c9c20cd60a.css">
-  <script type="module" data-rem="" src="/app.6e95f25778d8.js"></script>
+  <link rel="stylesheet" href="/scroll.c6fab2f76fbb.css">
+  <script type="module" data-rem="" src="/app.28af97a41cc1.js"></script>
 <link rel="canonical" href="https://rem-pushups.github.io/he/">
   <meta property="og:url" content="https://rem-pushups.github.io/he/">
   <link rel="alternate" hreflang="en" href="https://rem-pushups.github.io/">
@@ -280,18 +280,34 @@
     <div class="lake-inner">
       <div class="lake-copy">
         <div class="label"><svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>קרדיטים</div>
-        <h2 id="lake-title">מתאמנים עכשיו.<br><span>משתמשים אחר כך.</span></h2>
-        <p>כשהצבירה זמינה, התחילו אימון במסך הקרדיטים. אפשר להשתמש ביתרה לפתיחת אפליקציה חסומה או לאתגר השכמה.</p>
-        <p>שכיבות סמיכה בהשכמה ובפתיחת אפליקציה נספרות בסך הכול. רק אימון ייעודי יכול להעניק קרדיטים.</p>
+        <h2 id="lake-title">שכיבת סמיכה אחת.<br><span>קרדיט אחד.</span></h2>
+        <p>בקרדיטים שצברתם באימון אפשר לפתוח אפליקציה חסומה או להשלים אתגר השכמה.</p>
+        <div class="workout-demo" hidden>
+          <div class="workout-heading"><strong id="demo-title">הדגמת אימון</strong>
+            <button class="credit-reset" type="button"><svg class="i-reset" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 1.6 7.5"/></svg> איפוס</button>
+          </div>
+          <div class="workout-choices" role="group" aria-labelledby="demo-title"><button type="button" data-reps="5" data-award="5 קרדיטים!"><b>5</b> שכיבות סמיכה</button><button type="button" data-reps="10" data-award="10 קרדיטים!"><b>10</b> שכיבות סמיכה</button><button type="button" data-reps="15" data-award="15 קרדיטים!"><b>15</b> שכיבות סמיכה</button></div>
+        </div>
         <a class="credit-link" href="/he/pricing/">איך הקרדיטים עובדים <svg class="i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
       </div>
-      <div class="lake-stage" role="img" aria-label="מסך הקרדיטים עם יתרה לדוגמה של 26.">
+      <div class="lake-stage">
         <div class="lake-sun"></div>
         <div class="phone lake-phone"><div class="glass">
-          <img class="lake-view" alt="" src="/assets/current/credits-he.webp" loading="lazy">
-          <div class="ripple"></div>
+          <div class="lake-view" aria-hidden="true">
+            <img class="fjord" alt="" src="/assets/current/arctic_fjord.webp" loading="lazy">
+            <strong dir="rtl">קרדיטים</strong>
+            <div class="ice-number"><img class="" alt="" src="/assets/current/arctic_ice_2.webp" loading="lazy"><img class="" alt="" src="/assets/current/arctic_ice_6.webp" loading="lazy"></div><div class="ice-number reflection"><img class="" alt="" src="/assets/current/arctic_ice_2.webp" loading="lazy"><img class="" alt="" src="/assets/current/arctic_ice_6.webp" loading="lazy"></div>
+            <div class="ripple"></div>
+            <div class="credit-sum" hidden></div>
+          </div>
+          <div class="reward-scene" hidden>
+            <div class="reward-text" dir="auto"><span>הרווחת</span> <b></b></div>
+            <canvas width="540" height="1170" aria-hidden="true" hidden></canvas>
+            <button class="credit-continue" type="button" dir="rtl">המשך <span dir="ltr"><b></b> <svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></span></button>
+          </div>
         </div></div>
-        <div class="lake-balance" dir="ltr">26 <svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></div>
+        <div class="lake-balance" dir="ltr" aria-hidden="true"><span>26</span> <svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></div>
+        <div role="status" class="credit-status" dir="auto" data-label="יתרה לדוגמה">יתרה לדוגמה 26</div>
       </div>
     </div></section>
     <section class="routine" id="your-routine" aria-labelledby="routine-title">

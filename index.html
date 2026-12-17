@@ -15,8 +15,8 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/inter-latin.woff" as="font" type="font/woff" crossorigin="">
   <link rel="stylesheet" href="/styles.ebdc105b3241.css">
-  <link rel="stylesheet" href="/scroll.99c9c20cd60a.css">
-  <script type="module" data-rem="" src="/app.6e95f25778d8.js"></script>
+  <link rel="stylesheet" href="/scroll.c6fab2f76fbb.css">
+  <script type="module" data-rem="" src="/app.28af97a41cc1.js"></script>
 <meta name="google-site-verification" content="fKO3nv7lywt8oNZ5xXLn4XKnTkgyvUn664I6epkulvg">
   <meta name="msvalidate.01" content="CA48467A6D5D8074EA4493BAC01D2CEB">
   <link rel="canonical" href="https://rem-pushups.github.io/">
@@ -282,18 +282,34 @@
     <div class="lake-inner">
       <div class="lake-copy">
         <div class="label"><svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>Credits</div>
-        <h2 id="lake-title">Work out now.<br><span>Use credits later.</span></h2>
-        <p>Start a workout in Credits when earning is available. Use your balance toward a blocked app or an alarm challenge when you need it.</p>
-        <p>Alarm and app unlock push-ups count toward your total. Only dedicated workouts can earn credits.</p>
+        <h2 id="lake-title">One push-up.<br><span>One credit.</span></h2>
+        <p>Use credits earned in workouts to unlock a blocked app or complete an alarm challenge.</p>
+        <div class="workout-demo" hidden>
+          <div class="workout-heading"><strong id="demo-title">Workout demo</strong>
+            <button class="credit-reset" type="button"><svg class="i-reset" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 1.6 7.5"/></svg> Reset</button>
+          </div>
+          <div class="workout-choices" role="group" aria-labelledby="demo-title"><button type="button" data-reps="5" data-award="5 credits!"><b>5</b> push-ups</button><button type="button" data-reps="10" data-award="10 credits!"><b>10</b> push-ups</button><button type="button" data-reps="15" data-award="15 credits!"><b>15</b> push-ups</button></div>
+        </div>
         <a class="credit-link" href="/pricing/">How credits work <svg class="i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
       </div>
-      <div class="lake-stage" role="img" aria-label="The Credits lake with an example balance of 26.">
+      <div class="lake-stage">
         <div class="lake-sun"></div>
         <div class="phone lake-phone"><div class="glass">
-          <img class="lake-view" alt="" src="/assets/current/credits-en.webp" loading="lazy">
-          <div class="ripple"></div>
+          <div class="lake-view" aria-hidden="true">
+            <img class="fjord" alt="" src="/assets/current/arctic_fjord.webp" loading="lazy">
+            <strong dir="ltr">Credits</strong>
+            <div class="ice-number"><img class="" alt="" src="/assets/current/arctic_ice_2.webp" loading="lazy"><img class="" alt="" src="/assets/current/arctic_ice_6.webp" loading="lazy"></div><div class="ice-number reflection"><img class="" alt="" src="/assets/current/arctic_ice_2.webp" loading="lazy"><img class="" alt="" src="/assets/current/arctic_ice_6.webp" loading="lazy"></div>
+            <div class="ripple"></div>
+            <div class="credit-sum" hidden></div>
+          </div>
+          <div class="reward-scene" hidden>
+            <div class="reward-text" dir="auto"><span>You earned</span> <b></b></div>
+            <canvas width="540" height="1170" aria-hidden="true" hidden></canvas>
+            <button class="credit-continue" type="button" dir="ltr">Continue <span dir="ltr"><b></b> <svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></span></button>
+          </div>
         </div></div>
-        <div class="lake-balance" dir="ltr">26 <svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></div>
+        <div class="lake-balance" dir="ltr" aria-hidden="true"><span>26</span> <svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></div>
+        <div role="status" class="credit-status" dir="auto" data-label="Demo balance">Demo balance 26</div>
       </div>
     </div></section>
     <section class="routine" id="your-routine" aria-labelledby="routine-title">
