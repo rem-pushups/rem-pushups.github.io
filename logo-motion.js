@@ -11,13 +11,12 @@ export async function initializeLogo(reduced) {
       image.onerror = reject;
       image.src = src;
     });
-  const [motion, atlas, logo] = await Promise.all([
+  const [motion, logo] = await Promise.all([
     fetch("assets/logo-motion.json").then((r) => {
       if (!r.ok) throw Error("Motion data unavailable");
       return r.json();
     }),
-    load("assets/logo-atlas.webp"),
-    load("assets/pshup-logo.png"),
+    load("assets/rem-logo.png"),
   ]);
   let started = false,
     finished = false,
@@ -93,11 +92,11 @@ export async function initializeLogo(reduced) {
         ctx.fill();
         ctx.globalAlpha = rebuild * (1 - dissolve);
         ctx.drawImage(
-          atlas,
-          (index % 10) * 60,
-          Math.floor(index / 10) * 60,
-          60,
-          60,
+          logo,
+          (index % 10) * logo.width / 10,
+          Math.floor(index / 10) * logo.height / 10,
+          logo.width / 10,
+          logo.height / 10,
           -side / 2,
           -side / 2,
           side,
@@ -109,7 +108,7 @@ export async function initializeLogo(reduced) {
     if (dissolve > 0) {
       ctx.save();
       ctx.globalAlpha = dissolve;
-      ctx.drawImage(logo, 54, 241, 492, 127);
+      ctx.drawImage(logo, 0, 0, 600, 600);
       ctx.restore();
     }
   }
