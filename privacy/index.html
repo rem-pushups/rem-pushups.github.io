@@ -16,6 +16,11 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/inter-latin.woff" as="font" type="font/woff" crossorigin="">
   <link rel="stylesheet" href="/styles.1d85a4e0e4bf.css">
+  <style>
+    .deletion-request { margin-top: 1.1rem }
+    .deletion-request .play { background: var(--blue); max-width: 100%; text-align: center }
+    body > .language::before { content: ""; position: absolute; inset: 0 0 auto; height: 80px; background: white; filter: var(--white, none) }
+  </style>
   <script type="module" src="/app.84d59828863a.js"></script>
 <link rel="canonical" href="https://rem-pushups.github.io/privacy/">
   <meta property="og:url" content="https://rem-pushups.github.io/privacy/">
@@ -44,7 +49,7 @@
     <p>This website has no advertising or analytics trackers. The site host handles website traffic.</p>
     <h2 id="control">Delete your REM account and data</h2>
     <p>You can request deletion without installing or opening REM. Send an email from the address you use for REM to <a dir="ltr" href="mailto:bnmoshe@gmail.com">bnmoshe@gmail.com</a> with the subject <bdi dir="ltr">REM Account Deletion Request</bdi>.</p>
-    <p><a class="play" href="mailto:bnmoshe@gmail.com?subject=REM%20Account%20Deletion%20Request">Request deletion by email</a></p>
+    <div class="deletion-request"><a class="play" href="mailto:bnmoshe@gmail.com?subject=REM%20Account%20Deletion%20Request">Request deletion by email</a></div>
     <p>Send the message to submit your request. We’ll verify that the account is yours by email before deleting it. Never send a password or sign-in code. You can also use this address for privacy questions.</p>
     <p><strong>In the app</strong><br>While online, open Settings in REM, go to Your account, choose Delete account and confirm.</p>
     <p><strong>What we delete</strong><br>Deletion removes your REM sign-in account, synced workouts, alarm history, streaks, credits and in-app feedback. Signing out alone keeps your data.</p>
