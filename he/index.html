@@ -4,7 +4,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>REM — שעון מעורר עם שכיבות סמיכה וחסימת אפליקציות לאנדרואיד</title>
   <meta name="description" content="מתעוררים עם שכיבות סמיכה ומרוויחים זמן מסך. באפליקציית REM לאנדרואיד אפשר להגדיר שעון מעורר עם שכיבות סמיכה, לחסום זמנית אפליקציות שמסיחות את הדעת ולעקוב אחרי ההתקדמות.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#032554">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="REM">
   <meta property="og:title" content="REM — שעון מעורר עם שכיבות סמיכה וחסימת אפליקציות לאנדרואיד">
@@ -16,419 +16,56 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/inter-latin.woff" as="font" type="font/woff" crossorigin="">
   <link rel="stylesheet" href="/styles.1d85a4e0e4bf.css">
-  <link rel="stylesheet" href="/scroll.b78565a7381f.css">
-  <script type="module" data-rem="" src="/app.84d59828863a.js"></script>
-<link rel="canonical" href="https://rem-pushups.github.io/he/">
+  <link rel="stylesheet" href="/ocean.295ac3b15d35.css">
+
+  <script type="module" data-rem="" src="/experience.29d095f6095c.js"></script>
+<link rel="preload" href="/assets/product/water.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="/assets/product/Nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="canonical" href="https://rem-pushups.github.io/he/">
   <meta property="og:url" content="https://rem-pushups.github.io/he/">
   <link rel="alternate" hreflang="en" href="https://rem-pushups.github.io/">
   <link rel="alternate" hreflang="he" href="https://rem-pushups.github.io/he/">
   <link rel="alternate" hreflang="ar" href="https://rem-pushups.github.io/ar/">
   <link rel="alternate" hreflang="x-default" href="https://rem-pushups.github.io/">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://rem-pushups.github.io/#publisher","name":"REM","url":"https://rem-pushups.github.io/about/","logo":"https://rem-pushups.github.io/assets/rem-logo.png?v=face"},{"@type":"WebSite","url":"https://rem-pushups.github.io/","name":"REM","inLanguage":["en","he","ar"],"publisher":{"@id":"https://rem-pushups.github.io/#publisher"}},{"@type":"SoftwareApplication","@id":"https://rem-pushups.github.io/#app","name":"REM","operatingSystem":"Android","applicationCategory":"LifestyleApplication","url":"https://rem-pushups.github.io/he/","description":"מתעוררים עם שכיבות סמיכה ומרוויחים זמן מסך. באפליקציית REM לאנדרואיד אפשר להגדיר שעון מעורר עם שכיבות סמיכה, לחסום זמנית אפליקציות שמסיחות את הדעת ולעקוב אחרי ההתקדמות.","inLanguage":["en","he","ar"]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://rem-pushups.github.io/#publisher","name":"REM","url":"https://rem-pushups.github.io/about/","logo":"https://rem-pushups.github.io/assets/rem-logo.png?v=face"},{"@type":"WebSite","url":"https://rem-pushups.github.io/","name":"REM","inLanguage":["en","he","ar"],"publisher":{"@id":"https://rem-pushups.github.io/#publisher"}},{"@type":"SoftwareApplication","@id":"https://rem-pushups.github.io/#app","name":"REM: App blocking with push-ups","alternateName":"REM","identifier":"dev.pshup.app","operatingSystem":"Android","applicationCategory":"LifestyleApplication","url":"https://rem-pushups.github.io/he/","description":"מתעוררים עם שכיבות סמיכה ומרוויחים זמן מסך. באפליקציית REM לאנדרואיד אפשר להגדיר שעון מעורר עם שכיבות סמיכה, לחסום זמנית אפליקציות שמסיחות את הדעת ולעקוב אחרי ההתקדמות.","inLanguage":["en","he","ar"]}]}</script>
 </head>
-<body class="rem-site studio">
-  <a class="skip-link" href="#main">דילוג לתוכן</a><nav class="language" id="languages" dir="ltr" aria-label="שינוי שפה"><a lang="en" hreflang="en" href="/" >English</a><a lang="he" hreflang="he" href="/he/" aria-current="page">עברית</a><a lang="ar" hreflang="ar" href="/ar/" >العربية</a></nav>
-  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l3 2M2 6l4-4m12 0 4 4M7 19l-2 3m12-3 2 3"></path></symbol>
-    <symbol id="done" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6-8.5M8 11l4 4L22 4"></path></symbol>
-    <symbol id="weight" viewBox="0 0 24 24"><path d="M1 12h2m4 0h10m4 0h2M3 8v8M7 5v14M17 5v14M21 8v8" stroke-width="2.4"></path></symbol>
-    <symbol id="flame" viewBox="0 0 24 24"><path d="M12 22C3 22 1 13 7 7c0 3 1 4 2 4 0-4 3-5 3-10 3 2 5 6 5 10 1 0 2-1 2-3 4 8 0 14-7 14Z"></path></symbol>
-    <symbol id="tiles" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="7" height="7" rx="2"></rect><rect x="14" y="14" width="7" height="7" rx="2"></rect></symbol>
-    <symbol id="padlock" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"></path><rect x="4" y="10" width="16" height="12" rx="3"></rect></symbol>
-    <symbol id="rep" viewBox="-2 0 72 64">
-      <g stroke-width="4.5">
-        <path d="M6 41v5h3m37-1v1h5"></path>
-        <g class="plank" fill="currentColor" stroke="none">
-          <path d="M5 39Q13 33 18 32L27 27Q31 25 35 24L43 19Q49 16 50 22Q50 26 44 28L31 32Q27 36 20 37L7 43Z"></path>
-          <circle cx="57" cy="20" r="5.5"></circle>
-        </g>
-        <path class="arm" d="M46 23L44 34L46 45"></path>
-      </g>
-      <path d="M3 52h57" stroke-width="2.5"></path>
-    </symbol>
-  </svg>
-  <main id="main" tabindex="-1">
-    <section class="opening" aria-labelledby="hero-title">
-      <div class="stage">
-        <div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <div class="pitch"><div class="hero-brand"><div class="rem-mark" dir="ltr"><img src="/favicon.png" width="48" height="48" alt="">REM</div><strong class="hero-free">חינם לגמרי<svg aria-hidden="true" viewBox="0 0 200 14" preserveAspectRatio="none">
-    <path d="M2 11Q88 -3 198 7" pathLength="1"/>
-    <path d="M205 -10l5 -9m2 15 10 -4m-9 12 8 2"/>
-  </svg></strong></div>
-    <h1 id="hero-title">שתי שכיבות סמיכה.<br><span>שלוש דקות.</span></h1>
-    <p>REM הוא שעון מעורר וחוסם אפליקציות לאנדרואיד. עושים שכיבות סמיכה כדי להתעורר או לפתוח אפליקציה ל־90 שניות לכל חזרה.</p>
-    
-    <div class="store"><button type="button" class="get-rem" data-get aria-haspopup="dialog" aria-controls="coming"><img class="official" src="/assets/current/play-he.png" width="646" height="250" alt="להורדה ב־Google Play"></button><a class="see" data-download href="/he/#how-it-works">איך זה עובד? <svg class="i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></div>
-    <div class="orbit" dir="ltr" aria-hidden="true"><div class="orbit-face"><div class="orbit-ticks"></div><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" pathLength="100"/></svg><div class="time-chip">03:00</div><img src="/assets/fox-p07.webp" alt="" width="640" height="640" fetchpriority="high"></div></div>
-        <div class="product" role="img" aria-label="מסך האפליקציות מציג את Duolingo נעולה ודוגמה לשלוש דקות.">
-          <div class="burst" aria-hidden="true">
-            <i class="push-up"><svg aria-hidden="true"><use href="#rep"></use></svg></i>
-            <i class="lock"><svg aria-hidden="true" viewBox="0 0 24 24">
-              <path class="shackle" d="M7 10V7a5 5 0 0 1 10 0v3"></path>
-              <rect x="4" y="10" width="16" height="12" rx="3"></rect><path d="M12 15v2"></path>
-            </svg></i>
-            <i class="fire"><svg aria-hidden="true"><use href="#flame"></use></svg></i>
-            <i class="grid"><svg aria-hidden="true" viewBox="0 0 24 24">
-              <rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect>
-              <rect x="14" y="14" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="7" height="7" rx="2"></rect>
-            </svg></i>
-            <i class="lift"><svg aria-hidden="true"><use href="#weight"></use></svg></i>
-            <i class="complete"><svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M21 12a9 9 0 1 1-6-8.5"></path><path class="tick" pathLength="1" d="M8 11l4 4L22 4"></path>
-            </svg></i>
-            <i class="ringing"><svg aria-hidden="true"><use href="#clock"></use></svg></i>
-            <i class="credit"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m12 6 1.8 3.8 4.2.6-3 3 .7 4.2-3.7-2-3.7 2 .7-4.2-3-3 4.2-.6Z" fill="currentColor" stroke="none"></path></svg></i>
-          </div>
-          <div class="phone hero-block" aria-hidden="true"><div class="glass"><div class="choose-pane device-page">
-    <div class="app-head"><img class="" alt="" src="/assets/current/start-he.webp" fetchpriority="high"></div>
-    <div class="app-prompt">עשו את שכיבות הסמיכה שלי כדי שאוכל לחזור לטלפון!</div>
-    <div class="app-pet"><img class="" alt="" src="/assets/current/phone-pet.webp" fetchpriority="high"></div>
-    <div class="game-row"><div><img class="duo-icon" src="/assets/current/duolingo.svg" alt=""> <bdi dir="ltr">Duolingo</bdi></div><span><svg class="i-padlock" viewBox="0 0 24 24" aria-hidden="true"><use href="#padlock"/></svg></span><b>נעול</b></div>
-    <div class="device-button">＋ הוספת אפליקציות</div>
-    <div class="app-tabs"><b><svg class="i-clock" viewBox="0 0 24 24" aria-hidden="true"><use href="#clock"/></svg>שעונים</b><b><svg class="i-tiles" viewBox="0 0 24 24" aria-hidden="true"><use href="#tiles"/></svg>אפליקציות</b></div>
-  </div>
-  </div>
-    <div class="hero-motion"><div class="access-preview" dir="ltr"><svg class="i-padlock" viewBox="0 0 24 24" aria-hidden="true"><use href="#padlock"/></svg> <strong>03:00</strong><span>2 שכיבות סמיכה</span></div></div></div>
-        </div>
-      </div>
-    </section>
-    <button class="auto-scroll" type="button" hidden="">
-      <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"></path></svg><span>גלילה אוטומטית</span><span class="short">גלילה</span></span>
-      <span hidden=""><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"></path></svg><span>השהיית הגלילה</span><span class="short">השהיה</span></span>
-    </button>
-    <section class="walk apps-walk" id="how-it-works" aria-labelledby="apps-title" data-kind="apps">
-    <span class="route" id="apps"></span>
-    
-    <div class="tour-stage"><div class="tour-layout">
-      <h2 class="label" id="apps-title"><svg class="i-padlock" viewBox="0 0 24 24" aria-hidden="true"><use href="#padlock"/></svg>חסימת אפליקציות</h2>
-      <ol class="tour-steps" role="list">
-      <li id="apps-choose" data-step="choose">
-          <h3>בוחרים אפליקציה <span>לעצירה.</span></h3>
-          <div class="tip"><img src="/assets/tour/c03.webp" width="640" height="640" loading="lazy" alt=""><div><p>בוחרים את Duolingo בלשונית אפליקציות. הרשאת הנגישות מאפשרת ל־REM לזהות מתי פותחים אותה.</p></div></div>
-          <img class="still" alt="חסימת אפליקציות" src="/assets/current/duo-block-he.webp" loading="lazy">
-          
-        </li><li id="apps-block" data-step="block">
-          <h3>רגע לפני <span>השיעור הבא.</span></h3>
-          <div class="tip"><img src="/assets/fox-p07.webp" width="640" height="640" loading="lazy" alt=""><div><p>כשפותחים את Duolingo מופיע מסך החסימה של REM. לוחצים על המשך ובוחרים שכיבות סמיכה, קרדיטים או שילוב של שניהם.</p></div></div>
-          
-          
-        </li><li id="apps-earn" data-step="earn">
-          <h3>זזים בשביל <span>זמן מסך.</span></h3>
-          <div class="tip"><picture><source media="(prefers-reduced-motion:no-preference)" srcset="/assets/tour/rem-pushup.webp"><img src="/assets/tour/a05.webp" alt="" width="640" height="640" loading="lazy"></picture><div><p>כל שכיבת סמיכה שאומתה נותנת 90 שניות. שנו את היעד כדי לראות כמה זמן תקבלו.</p></div></div>
-          
-          <div class="try-goal" hidden><label for="effort">נסו יעד <b data-count>2</b></label>
-          <input id="effort" type="range" min="1" max="30" value="2" step="1"><output for="effort" data-min="דק׳" data-sec="שנ׳">3 דק׳</output></div>
-        </li><li id="apps-access" data-step="access">
-          <h3>הגיע הזמן <span>ל־Duolingo.</span></h3>
-          <div class="tip"><img src="/assets/tour/a04.webp" width="640" height="640" loading="lazy" alt=""><div><p>מסיימים את שכיבות הסמיכה ולוחצים על פתיחת Duolingo. הטיימר מראה כמה זמן נשאר לשיעור.</p></div></div>
-          
-          
-        </li><li id="apps-return" data-step="return">
-          <h3>נגמר הזמן. <span>הנעילה חוזרת.</span></h3>
-          <div class="tip"><img src="/assets/tour/a03.webp" width="640" height="640" loading="lazy" alt=""><div><p>כשהזמן נגמר, REM נועלת שוב את Duolingo. אפשר להפעיל תזכורת לפני הסיום.</p></div></div>
-          
-          
-        </li>
-      </ol>
-      <div class="tour-controls" hidden role="group" aria-label="חסימת אפליקציות">
-        <button type="button" aria-label="השלב הקודם"><svg class="i-back" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
-        <div class="tour-track"></div>
-        <button type="button" aria-label="השלב הבא"><svg class="i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
-      </div>
-      <div class="tour-art" aria-hidden="true" hidden>
-        <div class="dial"></div>
-        <div class="phone handset"><div class="glass" dir="rtl"><div class="choose-pane device-page">
-    <div class="app-head"><img class="" alt="" src="/assets/current/start-he.webp" fetchpriority="high"></div>
-    <div class="app-prompt">עשו את שכיבות הסמיכה שלי כדי שאוכל לחזור לטלפון!</div>
-    <div class="app-pet"><img class="" alt="" src="/assets/current/phone-pet.webp" fetchpriority="high"></div>
-    <div class="game-row"><div><img class="duo-icon" src="/assets/current/duolingo.svg" alt=""> <bdi dir="ltr">Duolingo</bdi></div><span><svg class="i-padlock" viewBox="0 0 24 24" aria-hidden="true"><use href="#padlock"/></svg></span><b>נעול</b></div>
-    <div class="device-button">＋ הוספת אפליקציות</div>
-    <div class="app-tabs"><b><svg class="i-clock" viewBox="0 0 24 24" aria-hidden="true"><use href="#clock"/></svg>שעונים</b><b><svg class="i-tiles" viewBox="0 0 24 24" aria-hidden="true"><use href="#tiles"/></svg>אפליקציות</b></div>
-  </div>
-  <div class="block-pane device-page">
-    <div class="camp"><img class="firefly" alt="" src="/assets/current/blocker_firefly.webp" loading="lazy"></div>
-    <img class="duo-icon" src="/assets/current/duolingo.svg" alt=""><strong>האפליקציה <bdi dir="ltr">Duolingo</bdi> חסומה</strong>
-    <span>לפני שלומדים שפה חדשה, בצעו שכיבות סמיכה או השתמשו בקרדיטים.</span>
-    <b>המשך</b>
-  </div>
-  <div class="earn-pane device-page">
-    <div class="wallet"><svg class="i-back" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><b dir="ltr"><svg viewBox="0 0 24 24"><path d="m4 16-1 5 5-1L21 7q1-1 0-2l-2-2q-1-1-2 0zM14 6l4 4"/></svg>31+</b><span><svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg> 26 ＋</span></div>
-    <div class="wheel-pair"><b>שכיבות סמיכה</b><b>קרדיטים</b><div class="rep-wheel"><small>1</small><b data-count>2</b><small>3</small></div><div class="rep-wheel"><small></small><b >0</b><small>1</small></div></div>
-    <div class="duration">משך הגישה<strong data-duration data-minute=" דק׳" data-second=" שנ׳">3 דק׳</strong>
-      <span>יתרה לאחר השימוש: 26</span>
+<body><a class="skip-link" href="#main">דילוג לתוכן</a>
+  <main class="ocean" id="main" tabindex="-1">
+    <div class="sea">
+      <header class="mast wrap"><a class="brand" href="/he/" dir="ltr"><img alt="" src="/favicon.png" width="48" height="48">REM</a>
+        <nav aria-label="מידע על REM"><a href="#how-it-works">איך זה עובד</a><a href="/he/guides/">מדריכים</a><a href="#faq">שאלות נפוצות</a></nav><details class="locales"><summary><svg aria-hidden="true" class="ico-globe" viewBox="0 0 24 24"><path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20"/></svg>עברית<svg aria-hidden="true" class="ico-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></summary><nav class="language" id="languages" dir="ltr" aria-label="שינוי שפה"><a lang="en" hreflang="en" href="/" >English</a><a lang="he" hreflang="he" href="/he/" aria-current="page">עברית</a><a lang="ar" hreflang="ar" href="/ar/" >العربية</a></nav></details></header>
+      <section class="intro wrap" aria-labelledby="hero-title">
+        <div class="promise"><h1 id="hero-title">שתי שכיבות סמיכה.<br><span>שלוש דקות.</span></h1>
+        <p>REM הוא שעון מעורר וחוסם אפליקציות לאנדרואיד. עושים שכיבות סמיכה כדי להתעורר או לפתוח אפליקציה ל־90 שניות לכל חזרה.</p><div class="actions"><a class="try" href="#how-it-works"><svg aria-hidden="true" class="ico-play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></svg>להתנסות בהדגמה</a><span><svg aria-hidden="true" class="ico-android" viewBox="0 0 24 24"><path d="M2 18a10 9 0 0 1 20 0ZM5 5l3 5m11-5-3 5M8 14h.2m7.6 0h.2"/></svg>בקרוב ב־Google Play.</span></div></div>
+        <div class="product-shot"><div class="phone" aria-hidden="true"><div class="display v-apps"><div class="system" dir="ltr"><b>9:41</b><svg viewBox="0 0 50 14" aria-hidden="true"><path d="M1 12 12 1v11ZM15 5Q23-1 31 5l-8 8ZM35 3h12v9H35Z" fill="currentColor" stroke="none"/></svg></div><div class="waterline"></div><div class="home-head"><img class="" src="/assets/product/rem_settings_a.webp" alt="" draggable="false"><span class="wallet"><svg aria-hidden="true" class="ico-coins" viewBox="0 0 24 24"><path d="M3 6a9 3.2 0 1 0 18 0 9 3.2 0 1 0-18 0M3 6v12c0 4.5 18 4.5 18 0V6M3 12c0 4.5 18 4.5 18 0"/></svg>16</span></div><div class="dialogue">אני בתורנות אפליקציות.</div><img class="pet" src="/assets/product/rem_overview_phone.webp" alt="" draggable="false"><span class="stats-link">לכל הנתונים</span><div class="app-list"><div class="panel"><span class="app-row"><img class="app-icon" src="/assets/product/preview_instagram.png" alt="" draggable="false"><span><bdi>Instagram</bdi><small><svg aria-hidden="true" class="ico-lock" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12q2 0 2 2v8q0 2-2 2H6q-2 0-2-2v-8q0-2 2-2"/></svg>חסומה</small></span><svg aria-hidden="true" class="ico-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span><span class="app-row"><img class="app-icon" src="/assets/product/preview_youtube.png" alt="" draggable="false"><span><bdi>YouTube</bdi><small><svg aria-hidden="true" class="ico-lock" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12q2 0 2 2v8q0 2-2 2H6q-2 0-2-2v-8q0-2 2-2"/></svg>חסומה</small></span><svg aria-hidden="true" class="ico-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span></div></div><div class="native-bar panel"><span class=""><svg aria-hidden="true" class="ico-clock" viewBox="0 0 24 24"><path d="M4 13a8 8 0 1 0 16 0 8 8 0 1 0-16 0M12 9v4l3 2M2 6l4-4m12 0 4 4M7 19l-2 3m12-3 2 3"/></svg></span><span class="add"><svg aria-hidden="true" class="ico-plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></span><span class="active"><svg aria-hidden="true" class="ico-apps" viewBox="0 0 24 24"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h6v6h-6z"/></svg></span></div><i class="gesture"></i></div></div><img class="hero-rem" src="/assets/product/rem_onboard_l01.webp" alt="" draggable="false"><a class="shot-target" href="#apps-block" aria-label="דוגמה לאפליקציה שנחסמה לבחירתכם ב־REM"></a></div>
+      </section>
+      <div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
-    <b class="device-button">התחלת האתגר</b>
-  </div>
-  <div class="access-pane device-page">
-    <strong><img class="duo-icon" src="/assets/current/duolingo.svg" alt=""><bdi dir="ltr">Duolingo</bdi></strong>
-    <span>הגיע הזמן ללמוד שפה חדשה!</span>
-    <b dir="ltr" data-time>03:00</b>
-    <small>נותרו</small>
-    <div class="device-button">פתיחת <bdi dir="ltr">Duolingo</bdi></div>
-    <span>סיום</span>
-  </div></div></div>
-      </div>
-    </div></div>
-  </section><section class="walk wake" id="alarm" aria-labelledby="wake-title" data-kind="alarm">
-    
-    <span class="route" id="alarm-vibration"></span><span class="route" id="alarm-voice"></span>
-    <div class="tour-stage"><div class="tour-layout">
-      <h2 class="label" id="wake-title"><svg class="i-clock" viewBox="0 0 24 24" aria-hidden="true"><use href="#clock"/></svg>שעונים עם שכיבות סמיכה</h2>
-      <ol class="tour-steps" role="list">
-      <li id="alarm-setup" data-step="setup">
-          <h3>מגדירים <span>שעון.</span></h3>
-          <div class="tip"><img src="/assets/tour/c01.webp" width="640" height="640" loading="lazy" alt=""><div><p>בלשונית שעונים בוחרים בהוספת שעון. נגדיר שעון לשבע בבוקר עם יעד של עשר שכיבות סמיכה.</p></div></div>
-          <img class="still" alt="שעונים עם שכיבות סמיכה" src="/assets/current/editor-he.webp" loading="lazy">
-          
-        </li><li id="alarm-time" data-step="time">
-          <h3>בוחרים את <span>שעת ההשכמה.</span></h3>
-          <div class="tip"><img src="/assets/tour/a03.webp" width="640" height="640" loading="lazy" alt=""><div><p>מחליקים את השעות והדקות למעלה או למטה עד שמופיעה השעה 07:00.</p></div></div>
-          
-          
-        </li><li id="alarm-type" data-step="type">
-          <h3>או מקלידים <span>את השעה.</span></h3>
-          <div class="tip"><img src="/assets/tour/a04.webp" width="640" height="640" loading="lazy" alt=""><div><p>לוחצים על סמל השעון בחלק העליון, מזינים שעות ודקות ולוחצים על סיום.</p></div></div>
-          
-          
-        </li><li id="alarm-repeat" data-step="repeat">
-          <h3>מתי השעון <span>יצלצל?</span></h3>
-          <div class="tip"><img src="/assets/tour/c03.webp" width="640" height="640" loading="lazy" alt=""><div><p>לוחצים על חזרתיות ובוחרים פעם אחת, כל יום או שני עד שישי. ללוח זמנים אחר בוחרים ימים לבחירה.</p></div></div>
-          
-          
-        </li><li id="alarm-days" data-step="days">
-          <h3>בוחרים <span>ימים.</span></h3>
-          <div class="tip"><img src="/assets/tour/a04.webp" width="640" height="640" loading="lazy" alt=""><div><p>מסמנים את הימים הרצויים ולוחצים על סיום. כאן בחרנו בימים שני, רביעי ושישי.</p></div></div>
-          
-          
-        </li><li id="alarm-goal" data-step="goal">
-          <h3>קובעים <span>יעד אישי.</span></h3>
-          <div class="tip"><picture><source media="(prefers-reduced-motion:no-preference)" srcset="/assets/tour/rem-pushup.webp"><img src="/assets/tour/a05.webp" alt="" width="640" height="640" loading="lazy"></picture><div><p>עם פלוס ומינוס בוחרים בין 1 ל־30 שכיבות סמיכה. היעד שלנו הוא עשר.</p></div></div>
-          
-          
-        </li><li id="alarm-sound" data-step="sound">
-          <h3>בוחרים <span>צלצול.</span></h3>
-          <div class="tip"><img src="/assets/tour/a06.webp" width="640" height="640" loading="lazy" alt=""><div><p>לחצו על הרמקול להשמעה. הצליל שתבחרו יישמר גם לשעונים חדשים.</p></div></div>
-          
-          
-        </li><li id="alarm-scene" data-step="scene">
-          <h3>איך תרצו <span>להתעורר?</span></h3>
-          <div class="tip"><img src="/assets/fox-a01.webp" width="640" height="640" loading="lazy" alt=""><div><p>בחרו מסך השכמה. הבוקר רם יקיש לנו על המסך.</p></div></div>
-          
-          
-        </li><li id="alarm-save" data-step="save">
-          <h3>הכול מוכן <span>לשבע בבוקר.</span></h3>
-          <div class="tip"><img src="/assets/celebrate.webp" width="640" height="640" loading="lazy" alt=""><div><p>לשמירה מאשרים מצלמה ובודקים באינטרנט שיש מספיק קרדיטים ליעד. השמירה עצמה לא מאריכה רצף.</p></div></div>
-          
-          
-        </li><li id="alarm-ringing" data-step="ringing">
-          <h3>הגיע הזמן <span>לקום.</span></h3>
-          <div class="tip"><img src="/assets/fox-a01.webp" width="640" height="640" loading="lazy" alt=""><div><p>לחצו על המשך לאתגר עם המצלמה. עצירת חירום בחינם גם ללא אינטרנט, ואינה מאריכה רצף.</p></div></div>
-          <img class="still" alt="מסך השכמה טוק טוק" src="/assets/current/tap.webp" loading="lazy">
-          
-        </li>
-      </ol>
-      <div class="tour-controls" hidden role="group" aria-label="שעונים עם שכיבות סמיכה">
-        <button type="button" aria-label="השלב הקודם"><svg class="i-back" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
-        <div class="tour-track"></div>
-        <button type="button" aria-label="השלב הבא"><svg class="i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
-      </div>
-      <div class="tour-art" aria-hidden="true" hidden>
-        <div class="dial"></div>
-        <div class="phone handset"><div class="glass" dir="rtl"><div class="editor device-page">
-    <div class="device-title"><svg class="i-back" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><b>הגדרת שעון</b><svg class="i-clock" viewBox="0 0 24 24" aria-hidden="true"><use href="#clock"/></svg></div>
-    <div class="edit-row alarm-hour" data-row="time" dir="ltr"><div><div class="wheel"><span>06</span><span>07</span></div><b>:</b><div class="wheel"><span>59</span><span>00</span></div></div></div>
-    <div class="edit-row" data-row="repeat"><svg class="i-flame" viewBox="0 0 24 24" aria-hidden="true"><use href="#flame"/></svg><b>חזרתיות</b><span class="schedule"><span>כל יום</span><span>ב׳ · ד׳ · ו׳</span></span><svg class="i-next" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></div>
-    <div class="edit-row" data-row="goal"><svg class="i-weight" viewBox="0 0 24 24" aria-hidden="true"><use href="#weight"/></svg><b>שכיבות סמיכה</b><div class="edit-count" ><i>−</i><div class="wheel"><span>9</span><span>10</span></div><i>+</i></div></div>
-    <div class="edit-row" data-row="sound"><svg class="i-bell" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h16l-2-4V9a6 6 0 0 0-12 0v4ZM10 20q2 3 4 0"/></svg><b>צליל</b><span dir="ltr">Angel's<br>Feather</span><svg class="i-next" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></div>
-    <div class="edit-row" data-row="scene"><svg class="i-clock" viewBox="0 0 24 24" aria-hidden="true"><use href="#clock"/></svg><div><b>מסך השכמה</b><span>ברירת מחדל · טוק טוק</span></div><svg class="i-next" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></div>
-    <div class="edit-row" data-row="vibration"><svg class="i-vibrate" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 7v10m18-10v10M0 9v6m24-6v6"/></svg><b>רטט</b><i class="switch"></i></div>
-    <div class="edit-row" data-row="voice"><b>הקול של<br>REM</b><span class="hear"><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg> השמעה</span><i class="switch"></i></div>
-    <div class="editor-actions"><b>שמירת שעון</b></div>
-  </div>
-  <div class="shade"></div><div class="numeric-time sheet">
-    <div><span>שעות (<bdi dir="ltr">00–23</bdi>)</span>07</div>
-    <div><span>דקות (<bdi dir="ltr">00–59</bdi>)</span>00</div>
-    <b class="device-button">סיום</b><b class="device-button">ביטול</b>
-  </div>
-  <div class="repeat-pane sheet">
-    <div class="repeat-list">
-      <strong>חזרתיות <span>×</span></strong>
-      <b>פעם אחת</b><b>כל יום <svg class="i-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 13 5 5L21 6"/></svg></b>
-      <b>שני עד שישי</b><b>ימים לבחירה <svg class="i-next" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></b>
-    </div>
-    <div class="repeat-days">
-      <strong><svg class="i-back" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> חזרה בימים<span>×</span></strong>
-      <div><b class="picked">ב׳</b><b class="">ג׳</b><b class="picked">ד׳</b><b class="">ה׳</b><b class="picked">ו׳</b><b class="">ש׳</b><b class="">א׳</b></div>
-      <span>שני, רביעי, שישי</span>
-      <b class="device-button">סיום</b>
-    </div>
-  </div>
-  <div class="sound-pane device-page">
-    <strong><svg class="i-back" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> צליל</strong>
-    <div class="tone "><i></i><b dir="auto">ברירת מחדל</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div><div class="tone "><i></i><b dir="auto">80s Phone</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div><div class="tone picked"><i></i><b dir="auto">Angel's Feather</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div><div class="tone "><i></i><b dir="auto">Arcade</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div><div class="tone "><i></i><b dir="auto">Asteroid</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div><div class="tone "><i></i><b dir="auto">Atomic Bell</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div><div class="tone "><i></i><b dir="auto">Baby Waltz</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div><div class="tone "><i></i><b dir="auto">Bach Siciliano</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div><div class="tone "><i></i><b dir="auto">Beep Once</b><svg class="i-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Z M16 9q3 3 0 6 M19 6q6 6 0 12"/></svg></div>
-  </div>
-  <div class="scene-pane device-page">
-    <img class="scenery" alt="" src="/assets/current/picker_tap.webp" loading="lazy"><div class="portraits">
-    <div><img class="" alt="" src="/assets/current/wake_portrait_tap.webp" loading="lazy"><svg class="i-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 13 5 5L21 6"/></svg></div><div><img class="" alt="" src="/assets/current/wake_portrait_dawn.webp" loading="lazy"></div><div><img class="" alt="" src="/assets/current/wake_portrait_flight.webp" loading="lazy"></div></div>
-    <div class="editor-actions"><b>השמעה</b><b>שמירה</b></div>
-  </div>
-  <div class="save-pane device-page"><div class="confetti"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <img class="" alt="" src="/assets/current/saved.webp" loading="lazy"><strong>השעון נשמר!</strong>
-    <b>להגדיר אותו היה החלק הקל.</b>
-    <span class="streak-hint"><svg class="i-flame" viewBox="0 0 24 24" aria-hidden="true"><use href="#flame"/></svg>השלימו את אתגר השעון כדי להאריך את הרצף היומי.</span><span class="device-button">המשך</span>
-  </div>
-  <div class="wake-pane device-page">
-    <div class="wake-vector" data-native="wake_tap"><img class="" alt="" src="/assets/current/tap.webp" loading="lazy"></div>
-    <b>הגיע הזמן להתעורר</b>
-    <div class="wake-footer"><strong>המשך</strong><span>עצירת חירום</span></div>
-  </div></div></div>
-      </div>
-    </div></div>
-  </section><section class="lake-chapter" id="workouts" aria-labelledby="lake-title">
-    <div class="lake-inner">
-      <div class="lake-copy">
-        <div class="label"><svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>קרדיטים</div>
-        <h2 id="lake-title">שכיבת סמיכה אחת.<br><span>קרדיט אחד.</span></h2>
-        <p>בקרדיטים שצברתם באימון אפשר לפתוח אפליקציה חסומה או להשלים אתגר השכמה.</p>
-        <div class="workout-demo" hidden>
-          <div class="workout-heading"><strong id="demo-title">הדגמת אימון</strong>
-            <button class="credit-reset" type="button"><svg class="i-reset" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 1.6 7.5"/></svg> איפוס</button>
-          </div>
-          <div class="workout-choices" role="group" aria-labelledby="demo-title"><button type="button" data-reps="5" data-award="5 קרדיטים!"><b>5</b> שכיבות סמיכה</button><button type="button" data-reps="10" data-award="10 קרדיטים!"><b>10</b> שכיבות סמיכה</button><button type="button" data-reps="15" data-award="15 קרדיטים!"><b>15</b> שכיבות סמיכה</button></div>
+    <section class="experience" id="how-it-works" aria-labelledby="how-title">
+      <span class="route" id="apps" data-view="apps"></span><span class="route" id="apps-title" data-view="apps"></span><span class="route" id="apps-choose" data-view="apps"></span><span class="route" id="apps-block" data-view="block"></span><span class="route" id="apps-earn" data-view="unlock"></span><span class="route" id="effort" data-view="unlock"></span><span class="route" id="apps-access" data-view="timer"></span><span class="route" id="apps-return" data-view="apps"></span><span class="route" id="alarm" data-view="editor"></span><span class="route" id="wake-title" data-view="editor"></span><span class="route" id="alarm-setup" data-view="editor"></span><span class="route" id="alarm-time" data-view="editor"></span><span class="route" id="alarm-type" data-view="keyboard"></span><span class="route" id="alarm-repeat" data-view="repeat"></span><span class="route" id="alarm-days" data-view="days"></span><span class="route" id="alarm-goal" data-view="goal"></span><span class="route" id="alarm-sound" data-view="sound"></span><span class="route" id="alarm-vibration" data-view="editor"></span><span class="route" id="alarm-scene" data-view="ring"></span><span class="route" id="alarm-voice" data-view="editor"></span><span class="route" id="alarm-save" data-view="saved"></span><span class="route" id="alarm-ringing" data-view="ring"></span><span class="route" id="workouts" data-view="credits"></span><span class="route" id="lake-title" data-view="credits"></span><span class="route" id="demo-title" data-view="credits"></span><span class="route" id="your-routine" data-view="stats"></span><span class="route" id="daily-streak" data-view="gift"></span><span class="route" id="routine-title" data-view="stats"></span>
+      <div class="lab wrap">
+        <div class="selection"><h2 id="how-title">איך זה עובד</h2>
+          <nav hidden aria-label="הדגמה אינטראקטיבית עם נתוני דוגמה"><a href="#apps"><svg aria-hidden="true" class="ico-apps" viewBox="0 0 24 24"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h6v6h-6z"/></svg>אפליקציות</a><a href="#alarm"><svg aria-hidden="true" class="ico-clock" viewBox="0 0 24 24"><path d="M4 13a8 8 0 1 0 16 0 8 8 0 1 0-16 0M12 9v4l3 2M2 6l4-4m12 0 4 4M7 19l-2 3m12-3 2 3"/></svg>שעונים</a><a href="#workouts"><svg aria-hidden="true" class="ico-coins" viewBox="0 0 24 24"><path d="M3 6a9 3.2 0 1 0 18 0 9 3.2 0 1 0-18 0M3 6v12c0 4.5 18 4.5 18 0V6M3 12c0 4.5 18 4.5 18 0"/></svg>קרדיטים</a><a href="#your-routine"><svg aria-hidden="true" class="ico-flame" viewBox="0 0 24 24"><path d="M12 2C14 5 15 7 14 10C16 10 17 8 17 7C20 11 21 13 21 16C21 21 17 23 12 23C7 23 3 20 3 16C3 12 6 9 7 6C8 8 9 9 10 10C12 8 13 5 12 2Z"/></svg>נתונים</a></nav>
         </div>
-        <a class="credit-link" href="/he/pricing/">איך הקרדיטים עובדים <svg class="i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
-      </div>
-      <div class="lake-stage">
-        <div class="lake-sun"></div>
-        <div class="phone lake-phone"><div class="glass">
-          <div class="lake-view" aria-hidden="true">
-            <img class="fjord" alt="" src="/assets/current/arctic_fjord.webp" loading="lazy">
-            <strong dir="rtl">קרדיטים</strong>
-            <div class="ice-number"><img class="" alt="" src="/assets/current/arctic_ice_2.webp" loading="lazy"><img class="" alt="" src="/assets/current/arctic_ice_6.webp" loading="lazy"></div><div class="ice-number reflection"><img class="" alt="" src="/assets/current/arctic_ice_2.webp" loading="lazy"><img class="" alt="" src="/assets/current/arctic_ice_6.webp" loading="lazy"></div>
-            <div class="ripple"></div>
-            <div class="credit-sum" hidden></div>
-          </div>
-          <div class="reward-scene" hidden>
-            <div class="reward-text" dir="auto"><span>הרווחת</span> <b></b></div>
-            <canvas width="540" height="1170" aria-hidden="true" hidden></canvas>
-            <button class="credit-continue" type="button" dir="rtl">המשך <span dir="ltr"><b></b> <svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></span></button>
-          </div>
-        </div></div>
-        <div class="lake-balance" dir="ltr" aria-hidden="true"><span>26</span> <svg class="i-coins" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></div>
-        <div role="status" class="credit-status" dir="auto" data-label="יתרה לדוגמה">יתרה לדוגמה 26</div>
-      </div>
-    </div></section>
-    <section class="routine" id="your-routine" aria-labelledby="routine-title">
-      <div class="routine-heading">
-        <p class="label">השגרה היומית שלכם</p>
-        <h2 id="routine-title">קצת מאמץ.<br><span>התקדמות שאפשר לראות.</span></h2>
-        <p>קמים. זזים. רואים התקדמות.</p>
-      </div>
-      <div class="routine-grid">
-        <article>
-          <img src="/assets/celebrate.webp" width="640" height="640" alt="" loading="lazy">
-          <h3>חוגגים את ההתקדמות.</h3>
-          <p>ראו כמה שכיבות סמיכה עשיתם וכמה ימים ברצף.</p>
-          <a href="/he/features/#progress">עוד על ההתקדמות</a>
-        </article>
-        <article>
-          <picture>
-            <source media="(prefers-reduced-motion: no-preference)" srcset="/assets/tour/rem-pushup.webp">
-            <img src="/assets/tour/a05.webp" width="640" height="640" alt="" loading="lazy">
-          </picture>
-          <h3>הקרדיטים שלכם.</h3>
-          <p>כשהאפשרות זמינה, מתאמנים ומקבלים קרדיטים.</p>
-          <a href="/he/pricing/">איך עובדים הקרדיטים</a>
-        </article>
-        <article>
-          <img src="/assets/fox-p07.webp" width="640" height="640" alt="" loading="lazy">
-          <h3>בחרו תזכורות.</h3>
-          <p>קבלו תזכורת לפני שזמן השימוש באפליקציה נגמר.</p>
-          <a href="/he/features/#control">עוד על האפשרויות</a>
-        </article>
-      </div>
-    </section>
-    <section class="discover" aria-labelledby="discover-title">
-      <h2 id="discover-title">קצת פחות גלילה.<br><span>קצת יותר תנועה.</span></h2>
-      <div class="story-list"><a class="story-link" href="/he/guides/less-screen-time-more-exercise/"><img loading="lazy" src="/assets/fox-p07.webp" alt="" width="640" height="640">
-    <div><h3>איך לצמצם את זמן המסך ולזוז יותר</h3><p>ניסוי של שבוע עם אפליקציה אחת, יעד תנועה קטן ודוח זמן המסך שכבר נמצא בטלפון שלכם.</p></div></a><a class="story-link" href="/he/guides/push-up-alarm-clock/"><img loading="lazy" src="/assets/fox-a01.webp" alt="" width="640" height="640">
-    <div><h3>מהו שעון מעורר עם שכיבות סמיכה?</h3><p>כך מגדירים שעון ראשון באנדרואיד, בודקים את המצלמה, הקרדיטים וההרשאות ועוצרים צלצול גם ללא חיבור לאינטרנט.</p></div></a><a class="story-link" href="/he/guides/knee-push-ups-for-beginners/"><img loading="lazy" src="/assets/tour/a05.webp" alt="" width="640" height="640">
-    <div><h3>אפשר להתחיל בשכיבות סמיכה על הברכיים?</h3><p>נסו יעד קטן ב־REM. כך מציבים את הטלפון, מתרגלים ובודקים למה חזרה לא נספרה.</p></div></a></div>
-      <a class="see-all" href="/he/guides/">לכל המדריכים</a></section><section class="questions" id="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">שאלות נפוצות</h2>
-      <p id="rem-account-privacy">כשנכנסים עם Google, אפליקציית REM משתמשת בכתובת האימייל ובפרטי הפרופיל הבסיסיים שלכם דרך Firebase Authentication כדי לזהות את החשבון ולשחזר את ההתקדמות ואת הקרדיטים שלכם. ספירת שכיבות הסמיכה נעשית בטלפון בעזרת המצלמה הקדמית. הסרטון לא נשמר ולא מועלה לרשת. REM לא מייצרת תמונות או סרטונים. <a href="/he/privacy/">מדיניות הפרטיות</a></p>
-      <details>
-        <summary>איך עובד שעון המעורר?</summary>
-        <p>בחרו שעה ויעד שכיבות סמיכה. השמירה דורשת הרשאת מצלמה ויתרת קרדיטים מאושרת שמספיקה ליעד. כשהשעון מצלצל, השלימו את שכיבות הסמיכה כדי לכבות אותו, או עצרו בחינם גם ללא אינטרנט.</p>
-      </details>
-      <details>
-        <summary>מה אם אני לא יכול לעשות שכיבות סמיכה?</summary>
-        <p>אפשר תמיד לכבות את השעון בחינם, גם ללא אינטרנט. כיבוי מוקדם לא נחשב לרצף. אפשר גם לבצע שכיבות סמיכה על הברכיים.</p>
-      </details>
-      <details>
-        <summary>האם אתם מצלמים אותי?</summary>
-        <p>ספירת שכיבות הסמיכה מתבצעת במכשיר. הסרטונים לא נשמרים ולא מועלים. מספר החזרות יכול להסתנכרן עם החשבון.</p>
-      </details>
-      <details>
-        <summary>למה נדרשת הרשאת נגישות?</summary>
-        <p>כדי לזהות ולחסום אפליקציות שנבחרו. REM לא קוראת את תוכן המסך ולא מבצעת מחוות. אפשר לבטל את החסימה בכל רגע. שעונים מעוררים לא דורשים הרשאה זו.</p>
-      </details>
-      <details id="credits">
-        <summary>איך עובדים הקרדיטים ופתיחת האפליקציות?</summary>
-        <p>אפשר לפתוח אפליקציות ישירות בשכיבות סמיכה. רק אימוני קרדיטים ייעודיים מזכים בקרדיטים כשהשירות זמין; חזרות להשכמה ולפתיחה ישירה לא מזכות. כשהשימוש פעיל, קרדיטים יכולים לסייע בפתיחת אפליקציות או באתגר השכמה. בדקו את הזמינות ואת האישור באפליקציה לפני השימוש.</p>
-      </details>
-      <details>
-        <summary>איך מוחקים את החשבון?</summary>
-        <p>בהגדרות פתחו את החשבון שלכם ובחרו במחיקת חשבון. הרשומות המקומיות נשארות במכשיר. ראו <a href="/he/privacy/#control">נתוני החשבון והמכשיר</a> .</p>
-      </details>
-      <div class="faq-more" id="faq-more" aria-hidden="false">
-        <div class="faq-more-inner">
-          <details>
-            <summary>צריך קרדיטים לפתיחת אפליקציות?</summary>
-            <p>אפשר לפתוח אפליקציה בעזרת שכיבות סמיכה בלבד. כל שכיבת סמיכה מאומתת מעניקה 90 שניות.</p>
-          </details>
-          <details>
-            <summary>מה המטרה שלנו?</summary>
-            <p>פחות זמן מסך, יותר זמן לבריאות שלך. אנחנו כאן כדי לעזור לך לבנות הרגלים טובים יותר, שכיבת סמיכה אחת בכל פעם.</p>
-          </details>
-          <details>
-            <summary>איך בונים רצף יומי?</summary>
-            <p>השלימו אתגר השכמה בימים רצופים כדי לבנות רצף יומי. כשהשימוש בקרדיטים פעיל, השלמה בעזרתם יכולה להוסיף יום לרצף במכשיר הזה, אך לא שכיבות סמיכה. שמירת שעון לבדה לא מאריכה את הרצף.</p>
-          </details>
-          <details>
-            <summary>אילו אפליקציות כדאי לחסום?</summary>
-            <p>התחילו באפליקציה שפותחים בלי לחשוב, כמו רשת חברתית או משחק. אתם בוחרים מה לחסום.</p>
-          </details>
-          <details>
-            <summary>באילו שפות אפשר להשתמש?</summary>
-            <p>REM תומכת באנגלית, עברית וערבית, כולל תצוגה מימין לשמאל. גם באתר אפשר לעבור בין שלוש השפות.</p>
-          </details>
-          
+        <div class="coaching"><div aria-live="polite" aria-atomic="true" data-story><h3>בוחרים אפליקציה לחסימה.</h3>
+         <p>בחרו אפליקציה מותקנת וחברו את שירות הנגישות של REM. בפעם הבאה שהאפליקציה תיחסם, בחרו שתי שכיבות סמיכה. סיימו עם שתי חזרות שאומתו כדי להוסיף שלוש דקות גישה בלי להשתמש בקרדיטים.</p></div>
+         <div class="controls-row" hidden><button data-advance></button><button type="button" data-scene hidden></button><button data-reset aria-label="איפוס ההדגמה"><svg aria-hidden="true" class="ico-reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1.7 7.5"/></svg></button></div>
+         <small>הדגמה אינטראקטיבית עם נתוני דוגמה</small>
+         <noscript><p><a href="/he/features/">איך זה עובד</a> · <a href="/he/guides/push-up-alarm-clock/">שעונים</a> · <a href="/he/pricing/">קרדיטים</a></p></noscript>
         </div>
-      </div>
-      <button class="faq-toggle" hidden type="button" aria-expanded="false" aria-controls="faq-more">
-        <span class="faq-show-more">הצגת שאלות נוספות</span><span class="faq-show-less">הצגת פחות</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg>
-      </button>
-    </section>
-    <section class="close" id="download" aria-labelledby="close-title">
-      <img src="/assets/fox-a01.webp" loading="lazy" width="640" height="640" alt="רֶם מתמתח ליד שעון מעורר">
-      <div>
-        <h2 id="close-title">מתעוררים עם REM.</h2>
-        <strong class="free-message">אפליקציית REM תהיה חינמית לחלוטין.</strong>
-    <div class="store"><button type="button" class="get-rem" data-get aria-haspopup="dialog" aria-controls="coming"><img class="official" src="/assets/current/play-he.png" width="646" height="250" alt="להורדה ב־Google Play"></button><noscript><a class="play" href="/he/#how-it-works" data-download>איך זה עובד?</a></noscript></div>
+        <div class="sim" data-text="{&quot;access_reminder_app_title&quot;:&quot;הזמן שלך ב־⁨%1$s⁩ עומד להיגמר!&quot;,&quot;access_setup_continue&quot;:&quot;המשך&quot;,&quot;access_setup_custom&quot;:&quot;מותאם אישית&quot;,&quot;access_setup_custom_hint&quot;:&quot;כמה זמן לפני הנעילה להזכיר לך?&quot;,&quot;access_setup_custom_title&quot;:&quot;תזכורת מותאמת אישית&quot;,&quot;access_setup_five&quot;:&quot;5 דקות לפני הסיום&quot;,&quot;access_setup_hint&quot;:&quot;אפשר לקבל תזכורת לפני שהאפליקציה ננעלת שוב.&quot;,&quot;access_setup_minutes&quot;:&quot;דקות&quot;,&quot;access_setup_none&quot;:&quot;ללא תזכורת&quot;,&quot;access_setup_one&quot;:&quot;דקה לפני הסיום&quot;,&quot;access_setup_seconds&quot;:&quot;שניות&quot;,&quot;access_setup_thirty&quot;:&quot;30 שניות לפני הסיום&quot;,&quot;access_setup_title&quot;:&quot;מתי להזכיר לך?&quot;,&quot;access_setup_two&quot;:&quot;2 דקות לפני הסיום&quot;,&quot;add_alarm&quot;:&quot;הוספת שעון&quot;,&quot;alarm_confirm&quot;:{&quot;one&quot;:&quot;שימוש בקרדיט אחד&quot;,&quot;other&quot;:&quot;שימוש ב־%1$d קרדיטים&quot;,&quot;two&quot;:&quot;שימוש ב־%1$d קרדיטים&quot;},&quot;alarm_credit_required&quot;:&quot;אין לך מספיק קרדיטים לכיבוי השעון המעורר הזה במקרה חירום. נדרש קרדיט אחד לכל שכיבת סמיכה. עצירת חירום תמיד בחינם.&quot;,&quot;alarm_credit_understood&quot;:&quot;חזרה לשעון המעורר&quot;,&quot;alarm_delete_current&quot;:&quot;מחיקת השעון הנוכחי&quot;,&quot;alarm_dismiss_full&quot;:&quot;כיבוי השעון בקרדיטים&quot;,&quot;alarm_editor_credit_title&quot;:&quot;אין מספיק קרדיטים&quot;,&quot;alarm_name&quot;:&quot;שם השעון המעורר&quot;,&quot;alarm_name_optional&quot;:&quot;לא חובה&quot;,&quot;alarm_name_suggestions&quot;:[&quot;שגרת בוקר&quot;,&quot;חדר כושר&quot;,&quot;בית ספר&quot;,&quot;עבודה&quot;],&quot;alarm_off&quot;:&quot;כבוי&quot;,&quot;alarm_redeemable&quot;:&quot;קרדיטים לשעון המעורר הזה · %1$d&quot;,&quot;alarm_sound&quot;:&quot;צליל&quot;,&quot;alarm_start_reps&quot;:{&quot;one&quot;:&quot;התחלת שכיבת סמיכה אחת&quot;,&quot;other&quot;:&quot;התחלת %1$d שכיבות סמיכה&quot;,&quot;two&quot;:&quot;התחלת שתי שכיבות סמיכה&quot;},&quot;alarm_target_decrease&quot;:&quot;הקטנת מספר שכיבות הסמיכה&quot;,&quot;alarm_target_increase&quot;:&quot;הגדלת מספר שכיבות הסמיכה&quot;,&quot;alarm_use_start&quot;:{&quot;one&quot;:&quot;שימוש בקרדיט אחד והתחלה&quot;,&quot;other&quot;:&quot;שימוש ב־%1$d קרדיטים והתחלה&quot;,&quot;two&quot;:&quot;שימוש בשני קרדיטים והתחלה&quot;},&quot;alarms&quot;:&quot;שעונים&quot;,&quot;ap_available&quot;:&quot;לאפליקציות %1$d  ·  שמורים לשעונים %2$d&quot;,&quot;ap_back_rem&quot;:&quot;חזרה ל־REM&quot;,&quot;ap_open&quot;:&quot;פתיחה&quot;,&quot;ap_remove_all&quot;:&quot;הסרת כל החסימות&quot;,&quot;ap_save_count&quot;:&quot;שמירת %1$d אפליקציות&quot;,&quot;ap_save_one&quot;:&quot;שמירת אפליקציה אחת&quot;,&quot;ap_set_goal&quot;:&quot;קביעת יעד&quot;,&quot;ap_time_left&quot;:&quot;נותרו %1$s&quot;,&quot;app_unlock_now&quot;:&quot;פתיחת גישה זמנית&quot;,&quot;app_unlock_remaining&quot;:&quot;יתרת קרדיטים&quot;,&quot;apps&quot;:&quot;אפליקציות&quot;,&quot;apps_blocked_label&quot;:&quot;חסומה&quot;,&quot;apps_empty_headline&quot;:&quot;עדיין אין אפליקציות חסומות.&quot;,&quot;apps_empty_support&quot;:&quot;בחרו אפליקציה כדי להתחיל.&quot;,&quot;apps_finish_unlock&quot;:&quot;סיום ופתיחת הגישה&quot;,&quot;audit_alarm_status&quot;:&quot;שעון ל־%1$s · נותרו %2$d&quot;,&quot;audit_apply_days&quot;:&quot;אישור הימים&quot;,&quot;audit_enter_time&quot;:&quot;הקלדת שעה&quot;,&quot;audit_finish_set&quot;:&quot;סיום הסט&quot;,&quot;audit_next&quot;:&quot;הצלצול הבא&quot;,&quot;audit_set_time&quot;:&quot;קביעת שעה&quot;,&quot;audit_weekdays&quot;:&quot;ימים ב׳ עד ו׳&quot;,&quot;back&quot;:&quot;חזרה&quot;,&quot;blocked_instagram&quot;:&quot;לפני שמתחילים לגלול, בצעו שכיבות סמיכה או השתמשו בקרדיטים.&quot;,&quot;blocked_tiktok&quot;:&quot;לפני שעוברים לסרטון הבא, בצעו שכיבות סמיכה או השתמשו בקרדיטים.&quot;,&quot;blocked_youtube&quot;:&quot;לפני שלוחצים על פליי, בצעו שכיבות סמיכה או השתמשו בקרדיטים.&quot;,&quot;blocker_open_app&quot;:&quot;פתיחת ⁨%1$s⁩&quot;,&quot;blocker_remaining_label&quot;:&quot;נותרו&quot;,&quot;cancel&quot;:&quot;ביטול&quot;,&quot;clock_hour&quot;:&quot;שעות&quot;,&quot;clock_minute&quot;:&quot;דקות&quot;,&quot;clock_numeric_hour&quot;:&quot;שעות (⁦00–23⁩)&quot;,&quot;clock_numeric_minute&quot;:&quot;דקות (⁦00–59⁩)&quot;,&quot;creation_saved_rem&quot;:&quot;להגדיר אותו היה החלק הקל.&quot;,&quot;creation_saved_support&quot;:&quot;שכיבת סמיכה מאומתת אחת ביום שומרת על הרצף היומי.&quot;,&quot;creation_saved_title&quot;:&quot;השעון נשמר!&quot;,&quot;done&quot;:&quot;סיום&quot;,&quot;duty&quot;:&quot;אני בתורנות אפליקציות.&quot;,&quot;every_day&quot;:&quot;כל יום&quot;,&quot;fri&quot;:&quot;ו׳&quot;,&quot;gift_open&quot;:&quot;פתיחת מתנה · 30 קרדיטים&quot;,&quot;gift_opened&quot;:&quot;המתנה נפתחה&quot;,&quot;gift_saturday&quot;:&quot;מתנת שבת · 30 קרדיטים&quot;,&quot;hub_add_apps&quot;:&quot;הוספת אפליקציות&quot;,&quot;hub_search&quot;:&quot;חיפוש אפליקציות&quot;,&quot;locks&quot;:&quot;{name} תינעל שוב בעוד {span}.&quot;,&quot;mon&quot;:&quot;ב׳&quot;,&quot;once&quot;:&quot;פעם אחת&quot;,&quot;open_ringing_alarm&quot;:&quot;פתיחת השעון המעורר&quot;,&quot;premium_duration&quot;:&quot;משך הגישה&quot;,&quot;premium_no_matches&quot;:&quot;אין תוצאות. נסו חיפוש אחר.&quot;,&quot;push_day_alarm&quot;:&quot;אתגר ההשכמה הושלם&quot;,&quot;push_day_days&quot;:[&quot;ב׳&quot;,&quot;ג׳&quot;,&quot;ד׳&quot;,&quot;ה׳&quot;,&quot;ו׳&quot;,&quot;ש׳&quot;,&quot;א׳&quot;],&quot;push_day_one_rep&quot;:&quot;שכיבת סמיכה אחת&quot;,&quot;push_day_play&quot;:&quot;המשך&quot;,&quot;push_day_rep_label&quot;:&quot;%1$s שכיבות סמיכה&quot;,&quot;push_day_streak&quot;:&quot;רצף יומי&quot;,&quot;push_day_unlock&quot;:&quot;הגישה לאפליקציה נפתחה&quot;,&quot;push_day_workout&quot;:&quot;האימון הושלם&quot;,&quot;rem_alarm_pushups&quot;:&quot;שכיבות סמיכה&quot;,&quot;rem_approved_alarms_done&quot;:&quot;השכמות שהושלמו&quot;,&quot;rem_best_streak&quot;:&quot;הרצף היומי הארוך ביותר&quot;,&quot;rem_blocked_named_heading&quot;:&quot;האפליקציה %1$s חסומה&quot;,&quot;rem_credit_duration_both&quot;:&quot;%1$d דק׳ %2$d שנ׳&quot;,&quot;rem_credit_duration_minutes&quot;:&quot;%1$d דק׳&quot;,&quot;rem_credits&quot;:&quot;קרדיטים&quot;,&quot;rem_custom_days&quot;:&quot;ימים לבחירה&quot;,&quot;rem_emergency_stop&quot;:&quot;עצירת חירום&quot;,&quot;rem_full_stats&quot;:&quot;הנתונים שלך&quot;,&quot;rem_home_reps&quot;:&quot;שכיבות סמיכה: %1$d&quot;,&quot;rem_reps_metric&quot;:&quot;שכיבות סמיכה&quot;,&quot;rem_start_workout&quot;:&quot;צבירת קרדיטים&quot;,&quot;rem_view_full_stats&quot;:&quot;לכל הנתונים&quot;,&quot;rem_visual_default_sound&quot;:&quot;צליל ברירת המחדל של השעון&quot;,&quot;rem_visual_save_alarm&quot;:&quot;שמירת שעון&quot;,&quot;rem_visual_set_alarm&quot;:&quot;הגדרת שעון&quot;,&quot;rem_visual_sound_value&quot;:&quot;ברירת מחדל&quot;,&quot;repeat&quot;:&quot;חזרתיות&quot;,&quot;sat&quot;:&quot;ש׳&quot;,&quot;stats_lifetime&quot;:&quot;כל הזמנים&quot;,&quot;stats_this_week&quot;:&quot;השבוע&quot;,&quot;sun&quot;:&quot;א׳&quot;,&quot;thu&quot;:&quot;ה׳&quot;,&quot;tue&quot;:&quot;ג׳&quot;,&quot;unlocked_instagram&quot;:&quot;עכשיו אפשר לגלול. צפייה מהנה ברילס!&quot;,&quot;unlocked_tiktok&quot;:&quot;אפשר לעבור לסרטון הבא!&quot;,&quot;unlocked_youtube&quot;:&quot;הסרטון הבא שלך מוכן לצפייה!&quot;,&quot;vibration&quot;:&quot;רטט&quot;,&quot;wake_time&quot;:&quot;הגיע הזמן להתעורר&quot;,&quot;wed&quot;:&quot;ד׳&quot;,&quot;weekday_error&quot;:&quot;בחרו לפחות יום אחד בשבוע.&quot;}"><div class="phone" aria-hidden="true"><div class="display v-apps"><div class="system" dir="ltr"><b>9:41</b><svg viewBox="0 0 50 14" aria-hidden="true"><path d="M1 12 12 1v11ZM15 5Q23-1 31 5l-8 8ZM35 3h12v9H35Z" fill="currentColor" stroke="none"/></svg></div><div class="waterline"></div><div class="home-head"><img class="" src="/assets/product/rem_settings_a.webp" alt="" draggable="false"><span class="wallet"><svg aria-hidden="true" class="ico-coins" viewBox="0 0 24 24"><path d="M3 6a9 3.2 0 1 0 18 0 9 3.2 0 1 0-18 0M3 6v12c0 4.5 18 4.5 18 0V6M3 12c0 4.5 18 4.5 18 0"/></svg>16</span></div><div class="dialogue">אני בתורנות אפליקציות.</div><img class="pet" src="/assets/product/rem_overview_phone.webp" alt="" draggable="false"><span class="stats-link">לכל הנתונים</span><div class="app-list"><div class="panel"><span class="app-row"><img class="app-icon" src="/assets/product/preview_instagram.png" alt="" draggable="false"><span><bdi>Instagram</bdi><small><svg aria-hidden="true" class="ico-lock" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12q2 0 2 2v8q0 2-2 2H6q-2 0-2-2v-8q0-2 2-2"/></svg>חסומה</small></span><svg aria-hidden="true" class="ico-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span><span class="app-row"><img class="app-icon" src="/assets/product/preview_youtube.png" alt="" draggable="false"><span><bdi>YouTube</bdi><small><svg aria-hidden="true" class="ico-lock" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12q2 0 2 2v8q0 2-2 2H6q-2 0-2-2v-8q0-2 2-2"/></svg>חסומה</small></span><svg aria-hidden="true" class="ico-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span></div></div><div class="native-bar panel"><span class=""><svg aria-hidden="true" class="ico-clock" viewBox="0 0 24 24"><path d="M4 13a8 8 0 1 0 16 0 8 8 0 1 0-16 0M12 9v4l3 2M2 6l4-4m12 0 4 4M7 19l-2 3m12-3 2 3"/></svg></span><span class="add"><svg aria-hidden="true" class="ico-plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></span><span class="active"><svg aria-hidden="true" class="ico-apps" viewBox="0 0 24 24"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h6v6h-6z"/></svg></span></div><i class="gesture"></i></div></div></div>
       </div>
     </section>
-  </main><dialog id="coming" aria-labelledby="coming-title">
-      <form method="dialog"><button aria-label="סגירה">×</button></form>
-      <img src="/favicon.png" width="48" height="48" alt=""><h2 id="coming-title">בקרוב ב־Google Play</h2>
-      <p><strong>אפליקציית REM תהיה חינמית לחלוטין.</strong> לא יהיה צורך במינוי או ברכישות בתוך האפליקציה.</p>
-      <img class="official" src="/assets/current/play-he.png" width="646" height="250" alt="להורדה ב־Google Play"><a class="play" href="/he/#how-it-works" data-download>איך זה עובד?</a></dialog>
-  <footer><nav aria-label="מידע על REM"><a href="/he/features/">איך זה עובד</a><a href="/he/guides/">מדריכים</a>
+    <section class="questions" id="faq" aria-labelledby="faq-title"><h2 id="faq-title">שאלות נפוצות</h2>
+    <p id="rem-account-privacy">כשנכנסים עם Google, אפליקציית REM משתמשת בכתובת האימייל ובפרטי הפרופיל הבסיסיים שלכם דרך Firebase Authentication כדי לזהות את החשבון ולשחזר את ההתקדמות ואת הקרדיטים שלכם. ספירת שכיבות הסמיכה נעשית בטלפון בעזרת המצלמה הקדמית. הסרטון לא נשמר ולא מועלה לרשת. REM לא מייצרת תמונות או סרטונים. <a href="/he/privacy/">מדיניות הפרטיות</a></p>
+    <details ><summary>כמה זמן מקבלים?</summary><p>כל שכיבת סמיכה מאומתת בפתיחה ישירה מעניקה 90 שניות באפליקציה שבחרתם. שתיים מעניקות שלוש דקות בלי להוציא קרדיטים. הזמן ממשיך לרוץ גם אם עוברים לאפליקציה אחרת. כשהוא נגמר החסימה חוזרת. </p></details><details ><summary>מה צריך כדי להתחיל?</summary><p>אחרי ההיכרות נכנסים עם חשבון Google או כתובת אימייל מאומתת ובוחרים מה לחסום. באישורכם הנפרד, שירות הנגישות של אנדרואיד מאפשר ל־REM לזהות בטלפון איזו אפליקציה נפתחת, בלי לקרוא את תוכן המסך או לבצע מחוות. אפשר לכבות את החסימה. </p></details><details ><summary>האם REM מצלמת ושומרת סרטון?</summary><p>המצלמה הקדמית סופרת שכיבות סמיכה בטלפון עצמו. REM לא שומרת או מעלה וידאו לצורך הספירה. תוצאות האימונים יכולות להסתנכרן עם החשבון. אפשר לבצע שכיבות סמיכה רגילות או על הברכיים. <a href="/he/privacy/#camera">פרטיות</a></p></details><details id="credits"><summary>איך עובדים הקרדיטים?</summary><p>חשבונות חדשים זכאים מקבלים 10 קרדיטים חד־פעמיים לאחר אישור. כשאפשר לצבור קרדיטים, מתחילים אימון במסך הקרדיטים. כל חזרה מאושרת מעניקה קרדיט אחד עד ליתרה של 10,000. חזרות בשעון, בתרגול או בפתיחה ישירה לא מעניקות קרדיטים. כשהשימוש זמין אפשר לשלב קרדיטים ושכיבות סמיכה. הפעולות דורשות חיבור לאינטרנט. <a href="/he/pricing/">קרדיטים</a></p></details><details ><summary>אפשר לעצור צלצול בלי להתאמן?</summary><p>כן. מרחיבים את התראת השעון ובוחרים באפשרות לעצור את כל השעונים המצלצלים. זה בחינם, גם בלי אינטרנט, מצלמה או כניסה לחשבון. לאתגר בוחרים בפתיחת השעון. קרדיט אחד יכול להחליף שכיבת סמיכה אחת. שמירה או הפעלה מחייבות הרשאת מצלמה ואישור מקוון שיש מספיק קרדיטים פנויים לשמירה עבור היעד. </p></details><details id="faq-more"><summary>מה נחשב לרצף היומי?</summary><p>שכיבת סמיכה מאומתת אחת באימון קרדיטים, בפתיחת אפליקציה, בשעון או במבחן מתאים מספיקה ליום, גם אם עוצרים מוקדם. דילוג על יום מאפס את הרצף. רצף מיום ראשון עד שבת מזכה במתנה של 30 קרדיטים. השבוע הראשון מתחיל ביום ההפעלה. תרגול בהיכרות, בדיקת מצלמה, תשלום או עצירת חירום לבדם לא נחשבים. </p></details><details ><summary>אפשר לקבל תזכורת לפני שהזמן נגמר?</summary><p>בוחרים תזכורת בזמן תכנון הפתיחה או ממשיכים בלעדיה. האפשרויות תלויות במשך הגישה. נדרשות הרשאות להתראות ולתזכורות מדויקות באנדרואיד. תזכורות לאימוני קרדיטים מוגדרות בנפרד. </p></details>
+    <a class="guide-link" href="/he/guides/" id="discover-title">לכל המדריכים <svg aria-hidden="true" class="ico-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section>
+    <section class="finish" id="download"><div class="wrap"><div><h2 id="close-title">מרוויחים זמן מסך.</h2>
+      <p>חוסמים אפליקציות לבחירתכם או מתעוררים עם שעון שכיבות סמיכה.</p>
+      <div class="actions"><a class="try" href="#how-it-works"><svg aria-hidden="true" class="ico-play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></svg>להתנסות בהדגמה</a><span><svg aria-hidden="true" class="ico-android" viewBox="0 0 24 24"><path d="M2 18a10 9 0 0 1 20 0ZM5 5l3 5m11-5-3 5M8 14h.2m7.6 0h.2"/></svg>בקרוב ב־Google Play.</span></div></div><img alt="" src="/assets/fox-a02.webp" loading="lazy" width="640" height="640"></div></section>
+  </main><footer><nav aria-label="מידע על REM"><a href="/he/features/">איך זה עובד</a><a href="/he/guides/">מדריכים</a>
       <a href="/he/pricing/">קרדיטים</a><a href="/he/about/">על REM</a><a href="/he/#faq">שאלות נפוצות</a><a href="/he/privacy/">פרטיות</a><a href="/he/terms/">תנאי שימוש</a><a href="/he/privacy/#control">מחיקת חשבון</a></nav>
-      <span>© 2026 REM</span></footer>
-
-
-<svg class="rem-palette" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <span>© 2026 REM</span></footer><svg class="rem-palette" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <!-- Paint corrections in sRGB, only used when Samsung has replaced the palette.
        Paper maps the forced white surface (#1f1f1f), heading (#dceafd)
        and blue (#98c3fa) back to white, navy and REM blue respectively. -->

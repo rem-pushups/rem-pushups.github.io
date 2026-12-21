@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 44" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="glow"><stop stop-color="#37afff" stop-opacity=".31"/><stop offset=".21" stop-color="#3cdaff" stop-opacity=".71"/><stop offset=".33" stop-color="#e1ffff"/><stop offset=".48" stop-color="#49e7ff" stop-opacity=".76"/><stop offset="1" stop-color="#37afff" stop-opacity=".31"/></linearGradient>
+  <filter id="blur" x="-20%" width="140%" y="-100%" height="300%"><feGaussianBlur stdDeviation="3.4"/></filter>
+  <path id="wave" d="M-100 22 Q-50 2 0 22 T100 22 T200 22 T300 22" fill="none" stroke="url(#glow)"/>
+ </defs>
+ <use href="#wave" stroke-width="5" opacity=".65" filter="url(#blur)"/>
+ <use href="#wave" stroke-width="1.5" opacity=".65"/>
+</svg>

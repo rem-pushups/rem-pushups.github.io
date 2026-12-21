@@ -1,11 +1,11 @@
 {
-  "name": "REM \u2014 Push-Up Alarms & App Blocker",
+  "name": "REM: App blocking with push-ups",
   "short_name": "REM",
-  "description": "A little movement. A better day.",
+  "description": "Block selected Android apps and earn screen time with push-ups.",
   "lang": "en",
   "start_url": "/",
   "display": "browser",
-  "theme_color": "#1649f5",
+  "theme_color": "#032554",
   "background_color": "#fafcff",
   "icons": [
     {

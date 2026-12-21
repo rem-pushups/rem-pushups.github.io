@@ -2,7 +2,7 @@
 // The caller owns the clock and the balance, including the exact frame of each landing.
 window.createRemArctic=function(canvas,fjord,digits,before,amount,duration){
   "use strict";
-  const W=1080,H=2268,line=1314,interval=duration/amount;
+  const W=1080,H=2268,line=1314,interval=duration/(amount||1);
   const {sin,cos,PI,min,max}=Math;
   const ease=x=>{
     const u=min(1,max(0,x));
