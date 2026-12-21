@@ -96,6 +96,41 @@ function setupDemo(lab){
   const reduce=matchMedia("(prefers-reduced-motion:reduce)");
   const tabs=[...lab.querySelectorAll(".selection a")];
   find(".selection nav").hidden=false;
+  const section=lab.closest(".experience"), narrator=find(".narrator");
+  const tourActions=find(".tour-actions"), scrollButton=find("[data-scroll]"), resume=find("[data-resume]");
+  const steps=[
+    ["apps",".app-row","tour/c03",
+      l("Hi, I’m REM!","היי, אני REM!","مرحبًا، أنا REM!"),
+      l("Which app pulls you in? Pick one and I’ll stand guard. Let’s try Instagram.","איזו אפליקציה סוחפת אתכם? תבחרו אחת ואני אשמור עליה. נתחיל באינסטגרם.","أيّ تطبيق يشدّك أكثر؟ اختر واحدًا وسأتولى حراسته. لنجرّب إنستغرام.")],
+    ["block",".primary","fox-p07",
+      l("Caught you!","תפסתי אתכם!","وجدتك!"),
+      l("I pop up before your feed does. Still want a peek? You can unlock just this app.","אני כאן רגע לפני הפיד. עדיין רוצים להציץ? אפשר לפתוח רק את האפליקציה הזאת.","أظهر قبل أن ترى المنشورات. ما زلت تريد إلقاء نظرة؟ يمكنك فتح هذا التطبيق وحده.")],
+    ["unlock",".summary>div","product/rem_onboard_l01",
+      l("How about 3 minutes?","מה דעתכם על 3 דקות?","ما رأيك في ٣ دقائق؟"),
+      l("Each push-up gets you 90 seconds. Do two and Instagram is yours for three minutes.","כל שכיבת סמיכה נותנת לכם 90 שניות. שתיים, ויש לכם שלוש דקות באינסטגרם.","كل ضغطة تمنحك ٩٠ ثانية. ضغطتان تمنحانك ثلاث دقائق على إنستغرام.")],
+    ["exercise",".rep-counter","tour/a05",
+      l("I’ll count!","הספירה עליי!","سأعدّ لك!"),
+      l("In the app, I count with your front camera. Knee push-ups count too!","באפליקציה אני סופר בעזרת המצלמה הקדמית. גם שכיבות סמיכה על הברכיים נחשבות!","أعدّ الضغطات بالكاميرا الأمامية في التطبيق. والضغط على الركبتين يُحتسب أيضًا!")],
+    ["editor",".line:has(.stepper)","tour/a03",
+      l("Morning challenge?","אתגר לבוקר?","تحدّي الصباح؟"),
+      l("Set a push-up goal for your alarm. I’ll reserve one credit per rep as backup.","בחרו כמה שכיבות סמיכה לעשות כשהשעון מצלצל. אשמור בצד קרדיט אחד לכל חזרה, לגיבוי.","حدّد عدد الضغطات للمنبّه. سأحجز نقطة احتياطية لكل ضغطة.")],
+    ["ring",".primary","fox-a02",
+      l("Rise and shine!","בוקר טוב!","صباح الخير!"),
+      l("Open the alarm for your challenge, or stop the ringing for free from the notification.","פתחו את השעון לאתגר, או עצרו את הצלצול בחינם דרך ההתראה.","افتح المنبّه لبدء التحدّي، أو أوقف الرنين مجانًا من الإشعار.")],
+    ["credits",".primary","product/rem_onboard_g01",
+      l("Earn credits.","צוברים קרדיטים.","اجمع النقاط."),
+      l("Train here and I’ll give you a credit per confirmed push-up. Use it for apps or alarms.","כאן תקבלו קרדיט על כל שכיבת סמיכה מאומתת באימון. אפשר להשתמש בו לאפליקציות ולשעונים.","تمرّن هنا وسأعطيك نقطة لكل ضغطة مؤكّدة. استخدمها لفتح تطبيق أو إيقاف المنبّه.")],
+    ["stats",".line:nth-child(3)","tour/a04",
+      l("Five days in a row!","חמישה ימים ברצף!","خمسة أيام متتالية!"),
+      l("See that flame? Just one verified push-up in a workout, unlock or alarm keeps your streak going.","רואים את הלהבה? שכיבת סמיכה מאומתת אחת באימון, בפתיחת אפליקציה או בשעון מספיקה כדי לשמור על הרצף.","هل ترى الشعلة؟ ضغطة مؤكّدة واحدة في تمرين أو عند فتح تطبيق أو إيقاف منبّه تكفي لمواصلة السلسلة.")],
+    ["week",".chart","tour/c03",
+      l("Your week so far.","השבוע שלכם.","أسبوعك حتى الآن."),
+      l("Each bar shows the push-ups I counted on this phone that day. Dashes mark future days.","כל עמודה מראה כמה שכיבות סמיכה ספרתי באותו יום בטלפון הזה. הקווים מסמנים ימים שעוד לא הגיעו.","كل عمود يبيّن عدد الضغطات التي حسبتها على هذا الهاتف في ذلك اليوم. الشرطات للأيام القادمة.")],
+    ["gift",".week-dots","product/rem_saved_celebration",
+      l("A gift for you!","הפתעה לשבת!","مفاجأة السبت!"),
+      l("Sunday to Saturday without a miss? That’s 30 credits! Your first week starts on activation.","שמרו על הרצף מיום ראשון עד שבת ומחכים לכם 30 קרדיטים. השבוע הראשון מתחיל ביום ההפעלה.","حافظ على السلسلة من الأحد إلى السبت لتحصل على ٣٠ نقطة. يبدأ أسبوعك الأول يوم التفعيل.")]
+  ];
+  let guided=false, step=-1;
   let s=initial(),view,advance,animation,frame;
   let scene=0,wake=0;
   const sceneButton=find("[data-scene]");
@@ -107,18 +142,19 @@ function setupDemo(lab){
     return apps.includes(page)?0:workouts.includes(page)?2:["stats","week","gift"].includes(page)?3:1;
   }
   function explain(){
-    const [title,body,action,label]=description();
+    const [title,body,action,label]=guided?steps[step].slice(3):description();
     story.querySelector("h3").textContent=title;
     story.querySelector("p").textContent=body;
+    tabs.forEach((tab,i)=>{
+      if(i===group())tab.setAttribute("aria-current","true");else tab.removeAttribute("aria-current");
+    });
+    if(guided)return;
     advance=action;
     sceneButton.hidden=!["block","ring","stats","week"].includes(view);
     if(!sceneButton.hidden)sceneButton.textContent=group()===3?t.push_day_streak:l("Next scene","הסצנה הבאה","المشهد التالي");
     next.innerHTML=label+icon("arrow");
     next.disabled=!!phone.querySelector('[data-act="'+action+'"]:disabled');
     next.hidden=action==="wait";
-    tabs.forEach((tab,i)=>{
-      if(i===group())tab.setAttribute("aria-current","true");else tab.removeAttribute("aria-current");
-    });
   }
   function description(){
     const alarmHelp=l("Use the wheels or keyboard. Pick a name, days, sound and vibration. Saving or enabling needs camera access and an online check for one available credit per push-up.",
@@ -312,7 +348,8 @@ function setupDemo(lab){
     });
     explain();
     effects(node,changed).catch(()=>{}); // Illustrated fallback remains when optional motion cannot load.
-    if(focused||focusKey){
+    if(guided)spotlight();
+    if(!guided&&(focused||focusKey)){
       const control=focusKey&&node.querySelector('[data-value="'+focusKey+'"],[data-act="'+focusKey+'"]');
       (control||node.querySelector(".sheet input")||phone).focus({preventScroll:true});
     }
@@ -523,13 +560,13 @@ function setupDemo(lab){
   let touch,lastWheel=-Infinity;
   phone.addEventListener("wheel",e=>{
     const roller=e.target.closest(".roller");
-    if(!roller||!roller.querySelector("input")||e.ctrlKey)return;
+    if(guided||!roller||!roller.querySelector("input")||e.ctrlKey)return;
     e.preventDefault();
     if(performance.now()-lastWheel>110){move(roller,Math.sign(e.deltaY));lastWheel=performance.now()}
   },{passive:false});
   phone.addEventListener("pointerdown",e=>{
     const roller=e.target.closest(".roller");
-    if(roller?.querySelector("input"))touch={roller,y:e.clientY};
+    if(!guided&&roller?.querySelector("input"))touch={roller,y:e.clientY};
   });
   phone.addEventListener("pointercancel",()=>touch=null);
   phone.addEventListener("pointerup",e=>{
@@ -539,19 +576,137 @@ function setupDemo(lab){
     }
     touch=null;
   });
+  // Measure the real translated control, including changes in font metrics and phone size.
+  function spotlight(){
+    const display=phone.firstElementChild;
+    const target=display.querySelector(steps[step][1]);
+    const box=target.getBoundingClientRect(), screenBox=display.getBoundingClientRect();
+    const light=display.querySelector(".spotlight")||document.createElement("i");
+    light.className="spotlight";
+    Object.assign(light.style,{
+      left:box.left-screenBox.left+"px",top:box.top-screenBox.top+"px",
+      width:box.width+"px",height:box.height+"px"
+    });
+    if(!light.isConnected)display.append(light);
+    find(".pointer").style.top=box.top+box.height/2-screenBox.top+display.offsetTop+"px";
+  }
+  function preview(index){
+    if(index===step)return;
+    step=index;
+    const [target,,pose]=steps[index];
+    lab.dataset.side=index%2?"end":"start";
+    find(".guide-rem").src="/assets/"+pose+".webp";
+    s=initial();
+    if(target==="unlock")s.fromBlock=true;
+    if(target==="exercise"){s.origin="unlock";s.target=s.reps}
+    if(target==="gift"){s.saturday=true;s.fromGift="stats"}
+    show(target);
+    if(!reduce.matches){
+      narrator.getAnimations().forEach(animation=>animation.cancel());
+      const sign=(index%2===0)===(lang==="en")?-1:1;
+      narrator.animate([{opacity:.3,transform:"translate("+sign*32+"px, 12px) scale(.95)"},{opacity:1,transform:"none"}],
+        {duration:350,easing:"cubic-bezier(.18,.84,.3,1.15)"});
+      find(".pointer path").animate([{strokeDashoffset:1},{strokeDashoffset:0}],{duration:320,delay:120,fill:"backwards"});
+    }
+  }
+  // Native page scrolling drives the tour. Short windows and reduced motion
+  // use the same scenes with the step button and no pinned scroll distance.
+  const pin=matchMedia("(min-height: 600px) and (min-width: 320px) and (prefers-reduced-motion: no-preference)");
+  function labelStep(){
+    scrollButton.querySelector("span").textContent=step===steps.length-1?l("Replay","מההתחלה","إعادة الجولة"):
+      section.classList.contains("pinned")?l("Scroll to explore","גללו לגילוי נוסף","مرّر للاستكشاف"):l("Next step","השלב הבא","الخطوة التالية");
+    scrollButton.classList.toggle("replay",step===steps.length-1);
+  }
+  function syncStep(){
+    if(!guided||!section.classList.contains("pinned"))return;
+    const rect=section.getBoundingClientRect();
+    const travel=rect.height-lab.offsetHeight;
+    if(!travel)return;
+    const progress=Math.max(0,Math.min(1,-rect.top/travel));
+    const index=Math.min(steps.length-1,Math.floor(progress*steps.length));
+    if(index!==step){preview(index);labelStep()}
+  }
+  function layoutTour(){
+    if(!guided)return;
+    const wasPinned=section.classList.contains("pinned");
+    const rect=section.getBoundingClientRect();
+    const inTour=rect.top<=1&&rect.bottom>=lab.offsetHeight-1;
+    // Allow large text to reflow normally. A change of scene alone must
+    // never collapse the scroll distance while the visitor is reading.
+    const pinned=pin.matches&&lab.offsetHeight<=innerHeight+1;
+    section.classList.toggle("pinned",pinned);
+    if(wasPinned!==pinned&&inTour)jump(step);
+    syncStep();
+    labelStep();
+    spotlight();
+  }
+  function jump(index){
+    const travel=section.offsetHeight-lab.offsetHeight;
+    preview(index);
+    labelStep();
+    window.scrollBy(0,section.getBoundingClientRect().top+(index?(index+.5)/steps.length*travel:0));
+  }
+  function startTour(){
+    guided=true;
+    section.classList.add("guided");
+    tourActions.hidden=false;
+    resume.hidden=true;
+    step=-1;
+    preview(0);
+    layoutTour();
+  }
+  function explore(){
+    if(!guided)return;
+    guided=false;
+    section.classList.remove("guided","pinned");
+    tourActions.hidden=true;
+    resume.hidden=false;
+    find(".spotlight")?.remove();
+    explain();
+    section.scrollIntoView({block:"start"});
+  }
+  // Keep the full hands-on demo available without letting scroll overwrite edits.
+  find("[data-explore]").onclick=()=>{explore();next.focus({preventScroll:true})};
+  phone.addEventListener("click",e=>{if(e.target.closest("button,input"))explore()},true);
+  phone.addEventListener("input",explore,true);
+  phone.addEventListener("keydown",e=>{
+    if(e.target.matches("input")&&["ArrowUp","ArrowDown"].includes(e.key))explore();
+  },true);
+  scrollButton.onclick=()=>jump((step+1)%steps.length);
+  resume.onclick=()=>{
+    const index=Math.max(0,step);
+    startTour();
+    jump(index);
+    scrollButton.focus({preventScroll:true});
+  };
+  section.style.setProperty("--travel",steps.length*54+"svh");
+  window.addEventListener("scroll",syncStep,{passive:true});
+  window.addEventListener("resize",layoutTour);
+  document.fonts.ready.then(layoutTour);
   function route(){
     const anchor=document.getElementById(location.hash.slice(1));
     const target=anchor?.dataset.view;
-    if(target||!view||anchor?.id==="how-it-works"){
+    if(target){
+      explore();
+      resume.hidden=false;
+      step=steps.findIndex(([name])=>name===target);
       s=initial();
-      show(target||"apps");
-    }
+      show(target);
+    }else if(!view||anchor===section)startTour();
   }
   window.addEventListener("hashchange",route);
+  document.querySelectorAll('a[href="#how-it-works"]').forEach(link=>link.addEventListener("click",()=>{
+    if(!guided&&location.hash===link.hash)startTour();
+  }));
   lab.addEventListener("click",event=>{
     const tab=event.target.closest("a");
+    if(guided&&tabs.includes(tab)&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey){
+      event.preventDefault();
+      jump(steps.findIndex(([name])=>name===document.querySelector(tab.hash).dataset.view));
+      return;
+    }
     if(tab?.hash===location.hash)route();
   });
-  reduce.addEventListener("change",()=>show(view));
+  reduce.addEventListener("change",()=>{show(view);layoutTour()});
   route();
 }
