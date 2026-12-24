@@ -114,7 +114,7 @@ export function screen(view,s,t,lang,live=false) {
           btn("confirm",s.credits?plural("alarm_confirm",s.credits):t.access_setup_continue,"primary");
       }
       case "exercise":return back(s.origin==="unlock"?"reminder":s.origin==="credits"?"credits":"allocation")+
-        `<strong>${t.rem_alarm_pushups}</strong><div class="rep-counter" dir="ltr"><b data-reps>0</b> / ${s.target}</div><div class="companion">${art("rem_pushup_raised","","png")}</div>`+
+        `<strong>${t.rem_alarm_pushups}</strong><div class="rep-counter" dir="ltr"><b data-reps>0</b> / ${s.target}</div><div class="companion">${art("rem_pushup_plank")}</div>`+
         btn("finish",s.origin==="unlock"?t.apps_finish_unlock:s.origin==="credits"?t.audit_finish_set:t.done,"primary");
       case "timer":return back("apps")+`<strong>${appIcon(s.app)}<bdi>${s.app}</bdi></strong>`+(s.grants[s.app]?.reps?t["unlocked_"+s.app.toLowerCase()]:"")+panel(timer+t.blocker_remaining_label)+btn("open",fmt("blocker_open_app",s.app),"primary")+go("apps",t.ap_back_rem,"return")+
         (s.grants[s.app]?.lead&&s.seconds>s.grants[s.app].lead?btn("preview",icon("bell")+[" Preview reminder"," הצגת תזכורת"," معاينة التذكير"][["en","he","ar"].indexOf(lang)],"skip-time"):"");

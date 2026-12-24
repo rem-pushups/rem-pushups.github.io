@@ -56,7 +56,7 @@ if (repetitions) {
 }
 
 
-import { initial, screen, access, clock, icon, scenes, wakes } from "./phone.50b7f59da07e.js";
+import { initial, screen, access, clock, icon, scenes, wakes } from "./phone.9b00ccc88766.js";
 
 const localeMenu=document.querySelector(".locales");
 if(localeMenu){
@@ -131,7 +131,7 @@ function setupDemo(lab){
       l("Sunday to Saturday without a miss? That’s 30 credits! Your first week starts on activation.","שמרו על הרצף מיום ראשון עד שבת ומחכים לכם 30 קרדיטים. השבוע הראשון מתחיל ביום ההפעלה.","حافظ على السلسلة من الأحد إلى السبت لتحصل على ٣٠ نقطة. يبدأ أسبوعك الأول يوم التفعيل.")]
   ];
   let guided=false, step=-1;
-  let s=initial(),view,advance,animation,frame;
+  let s=initial(),view,advance,animation,frame,repTimer;
   let scene=0,wake=0;
   const sceneButton=find("[data-scene]");
   const grant=()=>s.grants[s.app];
@@ -182,8 +182,8 @@ function setupDemo(lab){
         l("Pick a warning or skip it. Confirm your choice to preview the unlock. No real credits are spent.",
           "בוחרים מתי לקבל תזכורת או מוותרים עליה ומאשרים את הסכום. ההדגמה מדלגת על ספירת המצלמה ואין חיוב אמיתי.",
           "اختر توقيت التذكير أو تخطّه ثم أكّد المبلغ. يتجاوز العرض العدّ بالكاميرا ويعرض النتيجة دون استخدام نقاط حقيقية."),"confirm",s.reps?l("Preview push-ups","הדגמת שכיבות סמיכה","عرض تمارين الضغط"):see];
-      case "exercise":return [t.rem_alarm_pushups,l("In REM, the front camera counts your push-ups on the phone. Knee push-ups count too. This animation is a sample and never uses your camera.",
-        "ב־REM המצלמה הקדמית סופרת את שכיבות הסמיכה בטלפון. גם שכיבות סמיכה על הברכיים נחשבות. ההדגמה משתמשת באנימציה בלבד.",
+      case "exercise":return [t.rem_alarm_pushups,l("In REM, the front camera counts your push-ups on the phone. Knee push-ups count too. This demo never uses your camera.",
+        "ב־REM המצלמה הקדמית סופרת את שכיבות הסמיכה בטלפון. גם שכיבות סמיכה על הברכיים נחשבות. ההדגמה לא משתמשת במצלמה שלכם.",
         "تحسب الكاميرا الأمامية في REM تمارين الضغط على الهاتف، بما فيها التمارين على الركبتين. هذا العرض توضيحي ولا يستخدم الكاميرا."),"finish",see];
       case "timer":return [l("Your time starts now.","הזמן שלכם מתחיל עכשיו.","يبدأ وقتك الآن."),
         l("This example assumes you finished the chosen challenge. The timer runs even when you leave the app. Skip ahead to see it lock again.",
@@ -224,7 +224,7 @@ function setupDemo(lab){
   function syncPlayback(){
     const video=find(".checkpoint video");
     if(visible()){
-      if(!find(".companion[data-finished]"))animation?.play();
+      animation?.play();
       video?.play().catch(()=>{});
     }else{
       animation?.pause();
@@ -262,38 +262,23 @@ function setupDemo(lab){
         if(reward&&elapsed<duration+1350)frame=requestAnimationFrame(paint);
       }
       paint(start);
-    }else if(view==="ring"||view==="exercise"){
-      const exercise=view==="exercise";
+    }else if(view==="exercise"){
       const counter=node.querySelector("[data-reps]");
-      if(exercise){
-        counter.textContent=s.target;
-        if(!reduce.matches)counter.textContent=0;
-      }
-      if(reduce.matches)return;
-      const name=exercise?"rem_pushup":"wake_"+wakes[s.wake];
-      const container=node.querySelector(".flight,.companion");
-      let data;
-      try{
-        [,data]=await Promise.all([load("lottie.min"),fetch("/assets/product/"+name+".json").then(r=>r.json())]);
-      }catch{
-        if(counter)counter.textContent=s.target;
-        return;
-      }
+      if(reduce.matches){counter.textContent=s.target;return}
+      let reps=0;
+      repTimer=setInterval(()=>{
+        if(!visible())return;
+        counter.textContent=++reps;
+        if(reps>=s.target)clearInterval(repTimer);
+      },1200);
+    }else if(view==="ring"&&!reduce.matches){
+      const name="wake_"+wakes[s.wake];
+      const container=node.querySelector(".flight");
+      const [,data]=await Promise.all([load("lottie.min"),fetch("/assets/product/"+name+".json").then(r=>r.json())]);
       if(!node.isConnected)return;
       animation=window.lottie.loadAnimation({container,renderer:"canvas",animationData:data,loop:true,autoplay:false,
-        rendererSettings:{preserveAspectRatio:exercise?"xMidYMid meet":"xMidYMin slice",dpr:1.5}});
+        rendererSettings:{preserveAspectRatio:"xMidYMin slice",dpr:1.5}});
       container.classList.add("ready");
-      if(exercise){
-        let reps=0;
-        animation.addEventListener("loopComplete",()=>{
-          if(!node.isConnected)return;
-          counter.textContent=++reps;
-          if(reps>=s.target){
-            animation.goToAndStop(0,true);
-            container.dataset.finished="true";
-          }
-        });
-      }
       syncPlayback();
     }else if(view==="stats"||view==="week"){
       const stagger=i=>(lang==="en"?i:6-i)*80+180;
@@ -319,6 +304,7 @@ function setupDemo(lab){
     const changed=view!==target;
     const focused=phone.contains(document.activeElement);
     cancelAnimationFrame(frame);
+    clearInterval(repTimer);
     animation?.destroy();animation=null;
     if(target==="gift"&&view!=="gift")s.fromGift=view||"stats";
     if(target==="stats"&&view!=="week"&&view!=="gift"&&view!=="stats")s.fromStats=view==="alarms"?"alarms":"apps";

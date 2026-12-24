@@ -222,7 +222,7 @@ footer{border-top:1px solid var(--line);padding-bottom:max(3rem,10svh)}
 .phone .v-block{background:#082343;color:#fff7e8}
 .checkpoint{position:absolute;inset:0 0 35cqw;pointer-events:none;z-index:-1}
 .checkpoint img,.checkpoint video,.flight img,.companion img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.checkpoint video:not(.ready),.flight.ready img,.companion.ready img{visibility:hidden}
+.checkpoint video:not(.ready),.flight.ready img{visibility:hidden}
 .checkpoint:after{content:"";position:absolute;inset:0;background:linear-gradient(#06142d,#06142dd9 26%,transparent 45%,transparent 91%,#082343)}
 .v-block .primary{margin-bottom:10cqw;width:95%}
 .v-block .app-icon{margin-top:1.4cqw;width:14cqw;height:14cqw}
@@ -372,7 +372,7 @@ footer{border-top:1px solid var(--line);padding-bottom:max(3rem,10svh)}
 .v-exercise .round{align-self:start}
 .rep-counter{font-size:9cqw;max-width:100%;overflow-wrap:anywhere}
 .rep-counter b{font-size:17cqw}
-.companion{position:relative;width:80%;aspect-ratio:1;margin:auto}
+.companion{position:relative;z-index:4;width:80%;aspect-ratio:1;margin:auto}
 .v-streak .week-dots{align-items:start}
 .week-dots span{flex:1;min-width:0}
 .week-dots span:last-child{flex:1.45}
