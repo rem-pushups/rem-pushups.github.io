@@ -1,7 +1,7 @@
 {
-  "name": "REM: App blocking with push-ups",
+  "name": "REM: Alarm Clock & App Blocker",
   "short_name": "REM",
-  "description": "Block selected Android apps and earn screen time with push-ups.",
+  "description": "Use push-ups to unlock apps or turn off your morning alarm. REM for Android is free and ad-free.",
   "lang": "en",
   "start_url": "/",
   "display": "browser",
