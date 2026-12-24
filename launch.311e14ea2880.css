@@ -1,0 +1,12 @@
+/* The hands-on demo uses sample data and never requests camera access. */
+.launch-actions{display:inline-grid;justify-items:center;gap:10px;max-width:100%;text-align:center}
+.launch-actions .demo-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 24px;border-radius:40px;background:var(--cyan);color:#032554;text-decoration:none;font-size:1.08rem;font-weight:780;line-height:1.3}
+.launch-actions .demo-link:hover{background:white}
+.launch-actions .ico-play{width:1.1em;height:1.1em;fill:currentColor;flex:none}
+.launch-actions small{font-size:.86rem;color:var(--text)}
+.promise .free-note{display:block;margin-block-start:.55em;color:white;font-weight:700}
+.article-cta .launch-actions{margin-block-start:1.1rem}
+@media(max-width:1000px){
+  .launch-actions .demo-link{font-size:1rem;min-height:48px;gap:8px}
+}
+@media(forced-colors:active){.launch-actions .demo-link{border:1px solid ButtonText}}
